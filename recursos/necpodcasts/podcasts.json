@@ -145,5 +145,40 @@
   "level": "A2",
   "desc": "Cómo quejarte con cortesía y resolver un problema.",
   "dur": "1:03"
+ },
+ {
+  "id": "b1-job-interview",
+  "title": "The Job Interview",
+  "level": "B1",
+  "desc": "Cómo hablar de ti y de tus puntos débiles en una entrevista de trabajo.",
+  "dur": "1:08"
+ },
+ {
+  "id": "b1-delayed-flight",
+  "title": "The Delayed Flight",
+  "level": "B1",
+  "desc": "Una historia en pasado continuo y cómo reaccionar cuando los planes cambian.",
+  "dur": "1:07"
+ },
+ {
+  "id": "b1-first-week-abroad",
+  "title": "My First Week in a New Country",
+  "level": "B1",
+  "desc": "Sobrevivir en inglés los primeros días en otro país.",
+  "dur": "1:07"
+ },
+ {
+  "id": "b1-small-habits",
+  "title": "Small Habits, Big Changes",
+  "level": "B1",
+  "desc": "Consejos para crear hábitos (should y condicionales).",
+  "dur": "1:03"
+ },
+ {
+  "id": "b1-phone-call",
+  "title": "A Difficult Phone Call",
+  "level": "B1",
+  "desc": "Cómo manejar una llamada en inglés y pedir que hablen más despacio.",
+  "dur": "1:10"
  }
 ]
