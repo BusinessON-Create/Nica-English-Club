@@ -75,5 +75,40 @@
   "level": "B1",
   "desc": "Platos y bebidas de Nicaragua explicados a un extranjero.",
   "dur": "1:05"
+ },
+ {
+  "id": "a1-coffee-shop",
+  "title": "At the Coffee Shop",
+  "level": "A1",
+  "desc": "Pedir en una cafetería con cortesía.",
+  "dur": "0:46"
+ },
+ {
+  "id": "a1-asking-directions",
+  "title": "Excuse Me, Where Is the Bus Station?",
+  "level": "A1",
+  "desc": "Pedir direcciones y pedir que te repitan.",
+  "dur": "0:53"
+ },
+ {
+  "id": "a1-nice-to-meet-you",
+  "title": "Nice to Meet You",
+  "level": "A1",
+  "desc": "Conversación básica al conocer a alguien.",
+  "dur": "0:43"
+ },
+ {
+  "id": "a1-invitations",
+  "title": "Do You Want to Come?",
+  "level": "A1",
+  "desc": "Invitar, aceptar y rechazar con amabilidad.",
+  "dur": "0:43"
+ },
+ {
+  "id": "a1-not-feeling-well",
+  "title": "I Don't Feel Well",
+  "level": "A1",
+  "desc": "Decir cómo te sientes y hablar en una farmacia.",
+  "dur": "0:43"
  }
 ]
