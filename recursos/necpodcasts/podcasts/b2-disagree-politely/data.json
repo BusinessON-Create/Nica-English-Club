@@ -1,0 +1,204 @@
+{
+  "title": "How to Disagree Without a Fight",
+  "audio": "audio.mp3",
+  "quizSize": 6,
+  "sentences": [
+    {
+      "t": "Have you ever been at a dinner table where two people start arguing, and the temperature in the room suddenly drops?",
+      "s": 0,
+      "e": 5.9
+    },
+    {
+      "t": "I have, and it was uncomfortable.",
+      "s": 6.28,
+      "e": 8.36
+    },
+    {
+      "t": "Last winter, at a family dinner, my uncle said that young people today do not know how to work hard.",
+      "s": 8.86,
+      "e": 14.61
+    },
+    {
+      "t": "My cousin replied, \"That's ridiculous!\"",
+      "s": 15.0,
+      "e": 17.31
+    },
+    {
+      "t": "Within seconds, they were both raising their voices.",
+      "s": 17.73,
+      "e": 20.43
+    },
+    {
+      "t": "I took a deep breath and tried something different.",
+      "s": 20.96,
+      "e": 23.71
+    },
+    {
+      "t": "I said, \"I see your point, Uncle. Some people really do take it easy. But have you considered that jobs are very different now?\"",
+      "s": 24.08,
+      "e": 31.68
+    },
+    {
+      "t": "He paused.",
+      "s": 32.4,
+      "e": 33.21
+    },
+    {
+      "t": "Then he said, \"Hmm, maybe you're right about that.\"",
+      "s": 33.58,
+      "e": 36.61
+    },
+    {
+      "t": "The tension disappeared, and we continued the conversation calmly.",
+      "s": 37.2,
+      "e": 40.64
+    },
+    {
+      "t": "The difference was not the opinion.",
+      "s": 41.01,
+      "e": 42.77
+    },
+    {
+      "t": "It was the way I expressed it.",
+      "s": 42.96,
+      "e": 44.56
+    },
+    {
+      "t": "I did not attack him.",
+      "s": 44.91,
+      "e": 46.08
+    },
+    {
+      "t": "I showed that I had listened first.",
+      "s": 46.38,
+      "e": 48.35
+    },
+    {
+      "t": "Remember three useful phrases.",
+      "s": 48.88,
+      "e": 50.97
+    },
+    {
+      "t": "\"I see your point, but\" shows respect.",
+      "s": 51.52,
+      "e": 54.29
+    },
+    {
+      "t": "\"That's one way to look at it\" opens the door to another view.",
+      "s": 54.76,
+      "e": 58.23
+    },
+    {
+      "t": "And \"Have you considered\" invites the other person to think.",
+      "s": 58.65,
+      "e": 62.3
+    },
+    {
+      "t": "Imagine a friend says something you strongly disagree with.",
+      "s": 62.79,
+      "e": 65.87
+    },
+    {
+      "t": "Stay calm and say out loud: \"I see your point, but have you considered...\"",
+      "s": 66.2,
+      "e": 70.83
+    },
+    {
+      "t": "You can disagree and still stay friends.",
+      "s": 71.2,
+      "e": 73.57
+    }
+  ],
+  "questions": [
+    {
+      "q": "What happened at the family dinner?",
+      "o": [
+        "The food was cold",
+        "Two relatives started arguing",
+        "Everyone laughed"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What did the uncle say?",
+      "o": [
+        "Young people do not know how to work hard",
+        "Cities are too noisy",
+        "Dinner was late"
+      ],
+      "a": 0
+    },
+    {
+      "q": "How did the cousin reply?",
+      "o": [
+        "That's ridiculous!",
+        "Maybe you're right",
+        "I see your point"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What happened next?",
+      "o": [
+        "They both left",
+        "They hugged",
+        "They both raised their voices"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What did the speaker do differently?",
+      "o": [
+        "Shouted louder",
+        "Showed that he or she had listened first",
+        "Left the table"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What question did the speaker ask?",
+      "o": [
+        "What is for dessert?",
+        "Have you considered that jobs are very different now?",
+        "Why are you so rude?"
+      ],
+      "a": 1
+    },
+    {
+      "q": "How did the uncle react?",
+      "o": [
+        "He became angrier",
+        "He ignored the speaker",
+        "He paused and said maybe the speaker was right"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What made the difference?",
+      "o": [
+        "The food",
+        "The time of day",
+        "The way the opinion was expressed"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Which phrase opens the door to another view?",
+      "o": [
+        "I don't care",
+        "That's ridiculous",
+        "That's one way to look at it"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What is the main idea of the talk?",
+      "o": [
+        "You can disagree respectfully and keep a good relationship",
+        "You should never discuss opinions",
+        "You must always win an argument"
+      ],
+      "a": 0
+    }
+  ]
+}

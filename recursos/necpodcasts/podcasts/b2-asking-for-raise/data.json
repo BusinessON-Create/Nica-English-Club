@@ -1,0 +1,209 @@
+{
+  "title": "Asking for a Raise",
+  "audio": "audio.mp3",
+  "quizSize": 6,
+  "sentences": [
+    {
+      "t": "Picture yourself outside your manager's office.",
+      "s": 0,
+      "e": 2.7
+    },
+    {
+      "t": "Your palms are sweaty, and you are rehearsing your first sentence for the tenth time.",
+      "s": 3.16,
+      "e": 7.6
+    },
+    {
+      "t": "Today, you are going to ask for a raise.",
+      "s": 8.18,
+      "e": 11.01
+    },
+    {
+      "t": "That was me two years ago.",
+      "s": 11.54,
+      "e": 13.1
+    },
+    {
+      "t": "I used to think that asking for more money was rude.",
+      "s": 13.48,
+      "e": 16.15
+    },
+    {
+      "t": "I was afraid that my boss would say no, or worse, think I was ungrateful.",
+      "s": 16.51,
+      "e": 20.81
+    },
+    {
+      "t": "But I prepared.",
+      "s": 21.21,
+      "e": 22.39
+    },
+    {
+      "t": "I wrote down what I had achieved: I had finished three major projects, trained two new colleagues, and saved the company about ten percent in costs.",
+      "s": 22.64,
+      "e": 30.7
+    },
+    {
+      "t": "I knocked on the door and said, \"Thank you for meeting me. I'd like to discuss my salary.\"",
+      "s": 31.07,
+      "e": 35.73
+    },
+    {
+      "t": "My voice was steady, which surprised me.",
+      "s": 36.13,
+      "e": 38.36
+    },
+    {
+      "t": "My manager listened carefully.",
+      "s": 38.66,
+      "e": 40.26
+    },
+    {
+      "t": "Then she said, \"Given your results, that seems fair. Let me talk to the director.\"",
+      "s": 40.58,
+      "e": 45.16
+    },
+    {
+      "t": "A week later, I got a raise of eight percent.",
+      "s": 45.56,
+      "e": 48.31
+    },
+    {
+      "t": "Here are the key phrases.",
+      "s": 48.69,
+      "e": 50.38
+    },
+    {
+      "t": "\"I'd like to discuss\" opens the topic politely.",
+      "s": 50.79,
+      "e": 53.83
+    },
+    {
+      "t": "\"Based on my results\" gives your reasons.",
+      "s": 54.19,
+      "e": 56.81
+    },
+    {
+      "t": "And \"Would it be possible to\" makes a request sound respectful but firm.",
+      "s": 57.03,
+      "e": 61.79
+    },
+    {
+      "t": "Now imagine you are in that room.",
+      "s": 62.18,
+      "e": 64.14
+    },
+    {
+      "t": "Sit up straight.",
+      "s": 64.46,
+      "e": 65.45
+    },
+    {
+      "t": "Breathe.",
+      "s": 65.67,
+      "e": 66.36
+    },
+    {
+      "t": "And say out loud: \"Based on my results, would it be possible to review my salary?\"",
+      "s": 66.57,
+      "e": 71.45
+    },
+    {
+      "t": "You deserve to be heard.",
+      "s": 71.79,
+      "e": 73.51
+    }
+  ],
+  "questions": [
+    {
+      "q": "Where does the speaker ask you to imagine yourself?",
+      "o": [
+        "In a bank",
+        "Outside your manager's office",
+        "At a bus stop"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What did the speaker used to think?",
+      "o": [
+        "Asking for more money was rude",
+        "Managers never listen",
+        "Salaries are always fair"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What was the speaker afraid of?",
+      "o": [
+        "That the boss would say no or think they were ungrateful",
+        "That the office would close",
+        "That colleagues would laugh"
+      ],
+      "a": 0
+    },
+    {
+      "q": "How did the speaker prepare?",
+      "o": [
+        "By practicing with the boss",
+        "By asking a friend to speak",
+        "By writing down what had been achieved"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Which achievement did the speaker mention?",
+      "o": [
+        "Training two new colleagues",
+        "Winning an award",
+        "Opening a new branch"
+      ],
+      "a": 0
+    },
+    {
+      "q": "How much did the speaker save the company?",
+      "o": [
+        "About fifty percent in costs",
+        "About ten percent in costs",
+        "Nothing"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What surprised the speaker?",
+      "o": [
+        "The speaker's voice was steady",
+        "The office was empty",
+        "The boss was late"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What was the final result?",
+      "o": [
+        "No raise",
+        "A new job",
+        "A raise of eight percent"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Which phrase gives your reasons?",
+      "o": [
+        "I'd like to discuss...",
+        "Based on my results...",
+        "Would it be possible to...?"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What is the main idea of the talk?",
+      "o": [
+        "You should never ask for more money",
+        "Managers always say no",
+        "Preparing and using respectful but firm language helps you ask for what you deserve"
+      ],
+      "a": 2
+    }
+  ]
+}

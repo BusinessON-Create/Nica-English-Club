@@ -1,0 +1,214 @@
+{
+  "title": "What Failure Taught Me",
+  "audio": "audio.mp3",
+  "quizSize": 6,
+  "sentences": [
+    {
+      "t": "Close your eyes and picture a moment when everything fell apart.",
+      "s": 0.02,
+      "e": 3.59
+    },
+    {
+      "t": "For me, it was the day my small business closed.",
+      "s": 3.94,
+      "e": 6.79
+    },
+    {
+      "t": "Three years of work, gone.",
+      "s": 6.93,
+      "e": 8.72
+    },
+    {
+      "t": "I remember standing in the empty shop, listening to the silence.",
+      "s": 8.88,
+      "e": 13.15
+    },
+    {
+      "t": "I felt ashamed.",
+      "s": 13.47,
+      "e": 14.5
+    },
+    {
+      "t": "If I had known then what I know now, I would have done many things differently.",
+      "s": 14.81,
+      "e": 18.74
+    },
+    {
+      "t": "I would have asked for advice earlier, and I would have spent less money on things I did not need.",
+      "s": 18.99,
+      "e": 23.55
+    },
+    {
+      "t": "But here is the surprising part.",
+      "s": 23.74,
+      "e": 25.64
+    },
+    {
+      "t": "That failure taught me more than any success.",
+      "s": 25.79,
+      "e": 28.59
+    },
+    {
+      "t": "I learned that people were not judging me as harshly as I was judging myself.",
+      "s": 28.83,
+      "e": 32.57
+    },
+    {
+      "t": "Friends called me.",
+      "s": 32.76,
+      "e": 33.82
+    },
+    {
+      "t": "A former customer even offered me a job.",
+      "s": 33.94,
+      "e": 36.13
+    },
+    {
+      "t": "Looking back, I am glad it happened.",
+      "s": 36.35,
+      "e": 38.39
+    },
+    {
+      "t": "Without that experience, I would never have started the career I have today.",
+      "s": 38.56,
+      "e": 42.24
+    },
+    {
+      "t": "Let me give you some phrases for talking about the past.",
+      "s": 42.47,
+      "e": 45.22
+    },
+    {
+      "t": "\"If I had known, I would have\" expresses regret.",
+      "s": 45.52,
+      "e": 48.79
+    },
+    {
+      "t": "\"Looking back\" introduces a reflection.",
+      "s": 49.02,
+      "e": 51.32
+    },
+    {
+      "t": "And \"I'm glad that\" shows you have accepted what happened.",
+      "s": 51.48,
+      "e": 54.71
+    },
+    {
+      "t": "Now think of one mistake in your life.",
+      "s": 54.71,
+      "e": 57.08
+    },
+    {
+      "t": "What did it teach you?",
+      "s": 57.28,
+      "e": 58.2
+    },
+    {
+      "t": "Take a breath, and say it out loud: \"If I hadn't failed, I wouldn't have learned to...\"",
+      "s": 58.48,
+      "e": 63.69
+    },
+    {
+      "t": "Failure is not the opposite of success.",
+      "s": 63.91,
+      "e": 65.98
+    },
+    {
+      "t": "It is part of it.",
+      "s": 65.98,
+      "e": 67.28
+    }
+  ],
+  "questions": [
+    {
+      "q": "What closed on the day the speaker describes?",
+      "o": [
+        "A friend's restaurant",
+        "The speaker's school",
+        "The speaker's small business"
+      ],
+      "a": 2
+    },
+    {
+      "q": "How long had the speaker worked on it?",
+      "o": [
+        "Three years",
+        "One year",
+        "Ten years"
+      ],
+      "a": 0
+    },
+    {
+      "q": "How did the speaker feel in the empty shop?",
+      "o": [
+        "Ashamed",
+        "Proud",
+        "Relieved"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What would the speaker have done differently?",
+      "o": [
+        "Moved abroad",
+        "Asked for advice earlier and spent less money",
+        "Worked fewer hours"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What surprised the speaker about other people?",
+      "o": [
+        "They ignored the speaker",
+        "They were not judging the speaker as harshly as the speaker did",
+        "They were angry"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What did a former customer do?",
+      "o": [
+        "Asked for money back",
+        "Offered the speaker a job",
+        "Opened a rival shop"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Why is the speaker glad it happened?",
+      "o": [
+        "It was fun",
+        "It saved money",
+        "It led to the career the speaker has today"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Which phrase expresses regret?",
+      "o": [
+        "If I had known, I would have...",
+        "I'm glad that...",
+        "Looking back..."
+      ],
+      "a": 0
+    },
+    {
+      "q": "What does \"Looking back...\" introduce?",
+      "o": [
+        "A question",
+        "An order",
+        "A reflection on the past"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What is the main idea of the talk?",
+      "o": [
+        "Businesses should never close",
+        "Shame is helpful",
+        "Failure can be a valuable part of success"
+      ],
+      "a": 2
+    }
+  ]
+}

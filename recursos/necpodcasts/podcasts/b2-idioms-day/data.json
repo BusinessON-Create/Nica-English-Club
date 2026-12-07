@@ -1,0 +1,209 @@
+{
+  "title": "A Day Full of Idioms",
+  "audio": "audio.mp3",
+  "quizSize": 6,
+  "sentences": [
+    {
+      "t": "Let me tell you about my Monday, and how English idioms helped me survive it.",
+      "s": 0,
+      "e": 4.73
+    },
+    {
+      "t": "I woke up feeling under the weather, but I could not stay home.",
+      "s": 5.21,
+      "e": 8.73
+    },
+    {
+      "t": "I had an important presentation.",
+      "s": 9.03,
+      "e": 10.68
+    },
+    {
+      "t": "At the office, I had to break the ice with a new client.",
+      "s": 11.16,
+      "e": 14.18
+    },
+    {
+      "t": "I told a small joke about the coffee machine, and he laughed.",
+      "s": 14.51,
+      "e": 17.48
+    },
+    {
+      "t": "After that, everything was a piece of cake.",
+      "s": 17.78,
+      "e": 20.3
+    },
+    {
+      "t": "During the meeting, my boss and I were not on the same page about the budget.",
+      "s": 20.68,
+      "e": 24.62
+    },
+    {
+      "t": "So we took a step back, listened to each other, and found a compromise.",
+      "s": 24.94,
+      "e": 28.87
+    },
+    {
+      "t": "The client loved it!",
+      "s": 29.17,
+      "e": 30.83
+    },
+    {
+      "t": "He said, \"You really hit the nail on the head.\"",
+      "s": 30.83,
+      "e": 33.26
+    },
+    {
+      "t": "I was over the moon.",
+      "s": 33.48,
+      "e": 35.05
+    },
+    {
+      "t": "By six o'clock, I was exhausted, so I decided to call it a day and went home.",
+      "s": 35.44,
+      "e": 40.19
+    },
+    {
+      "t": "Let's review.",
+      "s": 40.68,
+      "e": 41.61
+    },
+    {
+      "t": "\"Under the weather\" means slightly sick.",
+      "s": 42.24,
+      "e": 44.8
+    },
+    {
+      "t": "\"Break the ice\" means to start a conversation.",
+      "s": 45.29,
+      "e": 48.04
+    },
+    {
+      "t": "\"A piece of cake\" is something very easy.",
+      "s": 48.64,
+      "e": 51.26
+    },
+    {
+      "t": "\"On the same page\" means to agree or understand the same thing.",
+      "s": 51.83,
+      "e": 55.77
+    },
+    {
+      "t": "And \"call it a day\" means to stop working.",
+      "s": 56.07,
+      "e": 59.02
+    },
+    {
+      "t": "Now it is your turn.",
+      "s": 59.39,
+      "e": 60.93
+    },
+    {
+      "t": "Choose one idiom and use it to describe your day.",
+      "s": 61.1,
+      "e": 63.86
+    },
+    {
+      "t": "Say it out loud: \"Today I was a bit under the weather, but...\"",
+      "s": 64.11,
+      "e": 68.3
+    },
+    {
+      "t": "Idioms make your English sound alive.",
+      "s": 68.55,
+      "e": 71.16
+    }
+  ],
+  "questions": [
+    {
+      "q": "How did the speaker feel in the morning?",
+      "o": [
+        "Under the weather",
+        "Over the moon",
+        "On top of the world"
+      ],
+      "a": 0
+    },
+    {
+      "q": "Why could the speaker not stay home?",
+      "o": [
+        "There was a party",
+        "There was an important presentation",
+        "There was a trip"
+      ],
+      "a": 1
+    },
+    {
+      "q": "How did the speaker break the ice with the client?",
+      "o": [
+        "With a gift",
+        "With a song",
+        "With a joke about the coffee machine"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What did the speaker and the boss disagree about?",
+      "o": [
+        "The budget",
+        "The schedule",
+        "The client's name"
+      ],
+      "a": 0
+    },
+    {
+      "q": "How did they solve the problem?",
+      "o": [
+        "They took a step back, listened and found a compromise",
+        "They cancelled the meeting",
+        "They asked the client to decide"
+      ],
+      "a": 0
+    },
+    {
+      "q": "How did the speaker feel after the client's reaction?",
+      "o": [
+        "Over the moon",
+        "Exhausted",
+        "Angry"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What did the speaker do at six o'clock?",
+      "o": [
+        "Started a new project",
+        "Went to a party",
+        "Called it a day and went home"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What does \"a piece of cake\" mean?",
+      "o": [
+        "A dessert",
+        "A big problem",
+        "Something very easy"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What does \"on the same page\" mean?",
+      "o": [
+        "To arrive late",
+        "To read a book together",
+        "To agree or understand the same thing"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What is the main idea of the talk?",
+      "o": [
+        "Mondays are always bad",
+        "Idioms make your English sound natural and alive",
+        "Idioms should be avoided at work"
+      ],
+      "a": 1
+    }
+  ]
+}

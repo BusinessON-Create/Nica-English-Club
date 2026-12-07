@@ -1,0 +1,219 @@
+{
+  "title": "Why You Cannot Sleep",
+  "audio": "audio.mp3",
+  "quizSize": 6,
+  "sentences": [
+    {
+      "t": "Imagine it is two in the morning.",
+      "s": 0.08,
+      "e": 2.19
+    },
+    {
+      "t": "The house is silent, but your mind is not.",
+      "s": 2.53,
+      "e": 5.5
+    },
+    {
+      "t": "You are lying in bed, looking at the ceiling, and thinking about tomorrow's meeting.",
+      "s": 6.05,
+      "e": 10.34
+    },
+    {
+      "t": "If this sounds familiar, you are not alone.",
+      "s": 10.81,
+      "e": 13.68
+    },
+    {
+      "t": "According to sleep experts, about one in three adults has trouble sleeping at least once a week.",
+      "s": 14.13,
+      "e": 19.54
+    },
+    {
+      "t": "One reason is the blue light from our phones.",
+      "s": 19.82,
+      "e": 22.47
+    },
+    {
+      "t": "It is said that this light tricks the brain into thinking it is still daytime.",
+      "s": 22.73,
+      "e": 26.58
+    },
+    {
+      "t": "Another reason is stress.",
+      "s": 27.01,
+      "e": 28.74
+    },
+    {
+      "t": "When we worry, our body produces more of a hormone called cortisol, and we stay alert.",
+      "s": 29.01,
+      "e": 33.97
+    },
+    {
+      "t": "What can you do?",
+      "s": 34.31,
+      "e": 35.28
+    },
+    {
+      "t": "Researchers suggest that you should avoid screens an hour before bed.",
+      "s": 35.79,
+      "e": 39.66
+    },
+    {
+      "t": "They also recommend keeping your bedroom cool and dark, and going to bed at the same time every night.",
+      "s": 39.93,
+      "e": 45.58
+    },
+    {
+      "t": "I tried this myself.",
+      "s": 45.84,
+      "e": 47.19
+    },
+    {
+      "t": "It was difficult at first, and I was told that it would take at least two weeks.",
+      "s": 47.36,
+      "e": 51.47
+    },
+    {
+      "t": "But after ten days, I was falling asleep in twenty minutes.",
+      "s": 51.76,
+      "e": 55.18
+    },
+    {
+      "t": "Notice the language.",
+      "s": 55.59,
+      "e": 56.87
+    },
+    {
+      "t": "\"According to experts\" and \"It is said that\" are used to report information.",
+      "s": 57.26,
+      "e": 62.17
+    },
+    {
+      "t": "\"I was told that\" reports what someone said to you.",
+      "s": 62.52,
+      "e": 65.39
+    },
+    {
+      "t": "Now, close your eyes.",
+      "s": 65.87,
+      "e": 67.55
+    },
+    {
+      "t": "Breathe in slowly...",
+      "s": 68.04,
+      "e": 69.35
+    },
+    {
+      "t": "and out.",
+      "s": 69.75,
+      "e": 70.45
+    },
+    {
+      "t": "Think of a quiet place.",
+      "s": 71.07,
+      "e": 72.64
+    },
+    {
+      "t": "And say softly: \"According to experts, I should avoid screens before bed.\"",
+      "s": 73.09,
+      "e": 78.31
+    },
+    {
+      "t": "Sleep well.",
+      "s": 78.73,
+      "e": 79.65
+    }
+  ],
+  "questions": [
+    {
+      "q": "What time is it in the scene the speaker describes?",
+      "o": [
+        "Seven at night",
+        "Noon",
+        "Two in the morning"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What is the person in bed thinking about?",
+      "o": [
+        "Dinner",
+        "Last holiday",
+        "Tomorrow's meeting"
+      ],
+      "a": 2
+    },
+    {
+      "q": "According to experts, how many adults have trouble sleeping at least once a week?",
+      "o": [
+        "About one in three",
+        "Nearly all",
+        "About one in ten"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What is one cause mentioned?",
+      "o": [
+        "Blue light from phones",
+        "Loud neighbors",
+        "Cold coffee"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What hormone increases when we worry?",
+      "o": [
+        "Cortisol",
+        "Melatonin",
+        "Insulin"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What do researchers suggest about screens?",
+      "o": [
+        "Avoid them an hour before bed",
+        "Only use phones in bed",
+        "Use them more at night"
+      ],
+      "a": 0
+    },
+    {
+      "q": "How should the bedroom be?",
+      "o": [
+        "Warm and bright",
+        "Noisy and busy",
+        "Cool and dark"
+      ],
+      "a": 2
+    },
+    {
+      "q": "How long did the speaker take to fall asleep after ten days?",
+      "o": [
+        "About five minutes",
+        "About two hours",
+        "About twenty minutes"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Which phrase reports what someone said to you?",
+      "o": [
+        "It is said that...",
+        "According to experts...",
+        "I was told that..."
+      ],
+      "a": 2
+    },
+    {
+      "q": "What is the main idea of the talk?",
+      "o": [
+        "Sleep is not important",
+        "Phones are good before bed",
+        "Simple changes in habits can improve your sleep"
+      ],
+      "a": 2
+    }
+  ]
+}
