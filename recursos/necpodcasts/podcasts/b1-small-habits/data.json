@@ -1,0 +1,214 @@
+{
+  "title": "Small Habits, Big Changes",
+  "audio": "audio.mp3",
+  "quizSize": 6,
+  "sentences": [
+    {
+      "t": "Do you ever say, \"I will start tomorrow\"?",
+      "s": 0,
+      "e": 2.6
+    },
+    {
+      "t": "I did, for years.",
+      "s": 2.95,
+      "e": 4.59
+    },
+    {
+      "t": "I wanted to be healthier, but I always thought I needed a big plan.",
+      "s": 4.84,
+      "e": 8.56
+    },
+    {
+      "t": "Then a friend gave me a simple piece of advice: \"Start with something so small that you cannot say no.\"",
+      "s": 8.92,
+      "e": 14.8
+    },
+    {
+      "t": "So I started with two minutes.",
+      "s": 15.12,
+      "e": 17.01
+    },
+    {
+      "t": "Every morning, I drank a glass of water and stretched.",
+      "s": 17.32,
+      "e": 20.16
+    },
+    {
+      "t": "That was all.",
+      "s": 20.42,
+      "e": 21.08
+    },
+    {
+      "t": "After two weeks, something strange happened.",
+      "s": 21.42,
+      "e": 23.95
+    },
+    {
+      "t": "I did not feel tired in the morning, and I wanted to do more.",
+      "s": 24.22,
+      "e": 27.3
+    },
+    {
+      "t": "I walked for ten minutes.",
+      "s": 27.57,
+      "e": 28.86
+    },
+    {
+      "t": "Then twenty.",
+      "s": 29.05,
+      "e": 29.78
+    },
+    {
+      "t": "Six months later, I have lost five kilos, and I sleep much better.",
+      "s": 30.05,
+      "e": 34.13
+    },
+    {
+      "t": "The secret was not motivation.",
+      "s": 34.44,
+      "e": 36.21
+    },
+    {
+      "t": "It was making it easy.",
+      "s": 36.39,
+      "e": 37.74
+    },
+    {
+      "t": "If you want to change your life, you should start small.",
+      "s": 38.12,
+      "e": 41.36
+    },
+    {
+      "t": "If you do something every day, it becomes a habit.",
+      "s": 41.64,
+      "e": 44.65
+    },
+    {
+      "t": "And if you miss one day, do not worry.",
+      "s": 44.89,
+      "e": 47.1
+    },
+    {
+      "t": "Just start again tomorrow.",
+      "s": 47.31,
+      "e": 48.63
+    },
+    {
+      "t": "Take a moment.",
+      "s": 49.02,
+      "e": 49.88
+    },
+    {
+      "t": "Close your eyes and think: what is one small habit you could start tomorrow?",
+      "s": 50.1,
+      "e": 54.6
+    },
+    {
+      "t": "Now say it out loud: \"Tomorrow, I am going to start with...\" and finish the sentence.",
+      "s": 55.0,
+      "e": 60.14
+    },
+    {
+      "t": "Small steps.",
+      "s": 60.43,
+      "e": 61.46
+    },
+    {
+      "t": "Big changes.",
+      "s": 61.66,
+      "e": 62.7
+    }
+  ],
+  "questions": [
+    {
+      "q": "What did the speaker often say?",
+      "o": [
+        "I am too busy",
+        "I will start tomorrow",
+        "I will never change"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What advice did a friend give?",
+      "o": [
+        "Join a gym",
+        "Make a big plan",
+        "Start with something so small you cannot say no"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What did the speaker do every morning at first?",
+      "o": [
+        "Meditated for an hour",
+        "Ran five kilometers",
+        "Drank water and stretched"
+      ],
+      "a": 2
+    },
+    {
+      "q": "How long did the first routine take?",
+      "o": [
+        "Two minutes",
+        "One hour",
+        "Twenty minutes"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What happened after two weeks?",
+      "o": [
+        "The speaker stopped the habit",
+        "The speaker felt less tired and wanted to do more",
+        "The speaker felt more tired"
+      ],
+      "a": 1
+    },
+    {
+      "q": "How did the walking change?",
+      "o": [
+        "Always one hour",
+        "Ten minutes, then twenty",
+        "It did not change"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What was the result after six months?",
+      "o": [
+        "The speaker lost five kilos and sleeps better",
+        "The speaker got a new job",
+        "The speaker moved to a new house"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What should you do if you miss a day?",
+      "o": [
+        "Wait a month",
+        "Start again tomorrow",
+        "Quit"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Which sentence uses advice correctly?",
+      "o": [
+        "You should start small.",
+        "You shoulds start small.",
+        "You should to start small."
+      ],
+      "a": 0
+    },
+    {
+      "q": "What is the main idea of the talk?",
+      "o": [
+        "Habits are impossible to build",
+        "Big plans are always better",
+        "Small daily actions create lasting change"
+      ],
+      "a": 2
+    }
+  ]
+}

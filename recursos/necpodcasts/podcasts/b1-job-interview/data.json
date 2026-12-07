@@ -1,0 +1,224 @@
+{
+  "title": "The Job Interview",
+  "audio": "audio.mp3",
+  "quizSize": 6,
+  "sentences": [
+    {
+      "t": "Imagine this: it is Monday morning, and you are sitting in a waiting room.",
+      "s": 0.09,
+      "e": 4.33
+    },
+    {
+      "t": "Your hands are cold.",
+      "s": 4.79,
+      "e": 5.86
+    },
+    {
+      "t": "In five minutes, you have a job interview.",
+      "s": 6.27,
+      "e": 8.51
+    },
+    {
+      "t": "That was me last year.",
+      "s": 8.95,
+      "e": 10.26
+    },
+    {
+      "t": "I had prepared for days, but my heart was still racing.",
+      "s": 10.57,
+      "e": 13.86
+    },
+    {
+      "t": "The manager smiled and said, \"Tell me about yourself.\"",
+      "s": 14.15,
+      "e": 16.87
+    },
+    {
+      "t": "I took a breath and answered, \"I have worked in customer service for three years, and I am good at solving problems.\"",
+      "s": 17.13,
+      "e": 22.99
+    },
+    {
+      "t": "Then she asked, \"What is your biggest weakness?\"",
+      "s": 23.18,
+      "e": 25.85
+    },
+    {
+      "t": "That was a hard one.",
+      "s": 26.15,
+      "e": 27.19
+    },
+    {
+      "t": "I said, \"Sometimes I take too long to finish my work, because I want everything to be perfect. But I am learning to manage my time.\"",
+      "s": 27.54,
+      "e": 34.94
+    },
+    {
+      "t": "She nodded and wrote something down.",
+      "s": 35.2,
+      "e": 36.96
+    },
+    {
+      "t": "I felt a little better.",
+      "s": 37.21,
+      "e": 38.27
+    },
+    {
+      "t": "At the end, she said, \"We'll call you this week.\"",
+      "s": 38.42,
+      "e": 40.8
+    },
+    {
+      "t": "Two days later, my phone rang.",
+      "s": 40.99,
+      "e": 42.81
+    },
+    {
+      "t": "I got the job!",
+      "s": 43.0,
+      "e": 44.13
+    },
+    {
+      "t": "Here are some phrases to remember.",
+      "s": 44.36,
+      "e": 46.24
+    },
+    {
+      "t": "\"I have experience in\" shows what you have done.",
+      "s": 46.56,
+      "e": 49.44
+    },
+    {
+      "t": "\"I am good at\" shows your strengths.",
+      "s": 49.74,
+      "e": 51.92
+    },
+    {
+      "t": "And \"I am learning to\" turns a weakness into something positive.",
+      "s": 52.12,
+      "e": 55.95
+    },
+    {
+      "t": "Now, close your eyes and imagine your own interview.",
+      "s": 56.21,
+      "e": 59.29
+    },
+    {
+      "t": "Take a breath.",
+      "s": 59.56,
+      "e": 60.35
+    },
+    {
+      "t": "Smile.",
+      "s": 60.62,
+      "e": 61.37
+    },
+    {
+      "t": "And say out loud: \"I have experience in... and I am good at...\"",
+      "s": 61.59,
+      "e": 65.76
+    },
+    {
+      "t": "You are ready.",
+      "s": 65.97,
+      "e": 66.9
+    },
+    {
+      "t": "Good luck!",
+      "s": 67.01,
+      "e": 67.71
+    }
+  ],
+  "questions": [
+    {
+      "q": "Where does the speaker ask you to imagine you are sitting?",
+      "o": [
+        "In a waiting room",
+        "In a restaurant",
+        "In a car"
+      ],
+      "a": 0
+    },
+    {
+      "q": "When did the speaker's interview happen?",
+      "o": [
+        "Yesterday",
+        "Last year",
+        "Last week"
+      ],
+      "a": 1
+    },
+    {
+      "q": "How long has the speaker worked in customer service?",
+      "o": [
+        "Ten years",
+        "One year",
+        "Three years"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What does the speaker say they are good at?",
+      "o": [
+        "Writing reports",
+        "Solving problems",
+        "Speaking languages"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What weakness did the speaker mention?",
+      "o": [
+        "Not liking teamwork",
+        "Being late to work",
+        "Taking too long because everything must be perfect"
+      ],
+      "a": 2
+    },
+    {
+      "q": "How did the speaker make the weakness sound positive?",
+      "o": [
+        "By changing the subject",
+        "By saying, \"I am learning to manage my time\"",
+        "By saying it is not important"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What did the manager say at the end?",
+      "o": [
+        "Come back next year",
+        "You are late",
+        "We'll call you this week"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What happened two days later?",
+      "o": [
+        "The speaker got a call and got the job",
+        "The speaker got a rejection letter",
+        "The speaker had a second interview"
+      ],
+      "a": 0
+    },
+    {
+      "q": "Which phrase turns a weakness into something positive?",
+      "o": [
+        "I am good at...",
+        "I am learning to...",
+        "I have experience in..."
+      ],
+      "a": 1
+    },
+    {
+      "q": "What is the main idea of the talk?",
+      "o": [
+        "Interviews are always easy",
+        "Useful phrases help you feel confident in an interview",
+        "You should hide your weaknesses"
+      ],
+      "a": 1
+    }
+  ]
+}

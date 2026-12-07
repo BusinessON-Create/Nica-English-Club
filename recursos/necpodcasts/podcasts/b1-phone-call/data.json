@@ -1,0 +1,219 @@
+{
+  "title": "A Difficult Phone Call",
+  "audio": "audio.mp3",
+  "quizSize": 6,
+  "sentences": [
+    {
+      "t": "Phone calls in English are scary, right?",
+      "s": 0,
+      "e": 2.89
+    },
+    {
+      "t": "You cannot see the other person's face, and people talk fast.",
+      "s": 2.89,
+      "e": 6.48
+    },
+    {
+      "t": "Last month, I needed to call my internet company because my connection was not working.",
+      "s": 6.81,
+      "e": 11.41
+    },
+    {
+      "t": "I took a deep breath and dialed the number.",
+      "s": 11.87,
+      "e": 14.4
+    },
+    {
+      "t": "A man answered, \"Good morning, thank you for calling. How can I help you today?\"",
+      "s": 14.76,
+      "e": 18.08
+    },
+    {
+      "t": "He spoke so quickly!",
+      "s": 18.34,
+      "e": 19.91
+    },
+    {
+      "t": "I understood only half of it.",
+      "s": 20.04,
+      "e": 21.57
+    },
+    {
+      "t": "I did not hang up.",
+      "s": 21.91,
+      "e": 23.37
+    },
+    {
+      "t": "I said, \"I'm sorry, could you speak a little more slowly, please?\"",
+      "s": 23.37,
+      "e": 26.95
+    },
+    {
+      "t": "\"Of course,\" he said, more slowly.",
+      "s": 27.25,
+      "e": 29.75
+    },
+    {
+      "t": "\"What is the problem?\"",
+      "s": 30.02,
+      "e": 31.06
+    },
+    {
+      "t": "I explained, \"My internet has not been working since yesterday.\"",
+      "s": 31.37,
+      "e": 35.14
+    },
+    {
+      "t": "He asked for my name and address, and I spelled my last name letter by letter.",
+      "s": 35.44,
+      "e": 39.85
+    },
+    {
+      "t": "After ten minutes, he said, \"A technician will visit you tomorrow at ten.\"",
+      "s": 40.08,
+      "e": 44.14
+    },
+    {
+      "t": "I wrote everything down and repeated it: \"So, a technician will come tomorrow at ten, right?\"",
+      "s": 44.44,
+      "e": 49.58
+    },
+    {
+      "t": "\"Exactly,\" he said.",
+      "s": 49.82,
+      "e": 51.14
+    },
+    {
+      "t": "I hung up and smiled.",
+      "s": 51.44,
+      "e": 52.95
+    },
+    {
+      "t": "I did it!",
+      "s": 53.11,
+      "e": 53.91
+    },
+    {
+      "t": "Remember these phrases: \"Could you speak more slowly?\"",
+      "s": 54.22,
+      "e": 57.82
+    },
+    {
+      "t": "\"Could you repeat that, please?\"",
+      "s": 58.19,
+      "e": 59.59
+    },
+    {
+      "t": "And \"Let me check that I understood.\"",
+      "s": 59.86,
+      "e": 62.05
+    },
+    {
+      "t": "Imagine the phone is ringing.",
+      "s": 62.38,
+      "e": 63.94
+    },
+    {
+      "t": "Somebody answers.",
+      "s": 64.17,
+      "e": 65.16
+    },
+    {
+      "t": "Take a breath and say out loud: \"Hello, I'm calling because...\"",
+      "s": 65.39,
+      "e": 69.44
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why are phone calls in English scary?",
+      "o": [
+        "The phone is expensive",
+        "The calls are very long",
+        "You cannot see the other person's face and people talk fast"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Why did the speaker call?",
+      "o": [
+        "To order food",
+        "To book a flight",
+        "The internet connection was not working"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Who answered the phone?",
+      "o": [
+        "A woman from a bank",
+        "A recorded machine",
+        "A man from the internet company"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What was the first problem during the call?",
+      "o": [
+        "The man spoke very quickly",
+        "The man was rude",
+        "The line was bad"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What did the speaker say instead of hanging up?",
+      "o": [
+        "Goodbye",
+        "Call me later",
+        "Could you speak a little more slowly, please?"
+      ],
+      "a": 2
+    },
+    {
+      "q": "How did the speaker spell the last name?",
+      "o": [
+        "The speaker did not spell it",
+        "Letter by letter",
+        "Number by number"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Since when had the internet not been working?",
+      "o": [
+        "Since last week",
+        "Since yesterday",
+        "Since this morning"
+      ],
+      "a": 1
+    },
+    {
+      "q": "When will the technician come?",
+      "o": [
+        "Tomorrow at ten",
+        "Next week",
+        "Today at ten"
+      ],
+      "a": 0
+    },
+    {
+      "q": "How did the speaker check understanding?",
+      "o": [
+        "By sending an email",
+        "By hanging up",
+        "By repeating the information"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What is the main idea of the talk?",
+      "o": [
+        "Companies never help their clients",
+        "Simple phrases help you handle phone calls in English",
+        "You should never use the phone in English"
+      ],
+      "a": 1
+    }
+  ]
+}

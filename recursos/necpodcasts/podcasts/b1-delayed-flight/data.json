@@ -1,0 +1,194 @@
+{
+  "title": "The Delayed Flight",
+  "audio": "audio.mp3",
+  "quizSize": 6,
+  "sentences": [
+    {
+      "t": "Last summer, I was traveling to visit my sister.",
+      "s": 0.09,
+      "e": 2.96
+    },
+    {
+      "t": "I was waiting at the airport with a coffee and a good book when the announcement came: \"Flight 204 has been delayed by four hours.\"",
+      "s": 3.25,
+      "e": 10.81
+    },
+    {
+      "t": "Four hours!",
+      "s": 10.81,
+      "e": 12.4
+    },
+    {
+      "t": "Everyone around me sighed.",
+      "s": 12.63,
+      "e": 14.45
+    },
+    {
+      "t": "Some people were complaining, and others were running to the desk.",
+      "s": 14.45,
+      "e": 17.75
+    },
+    {
+      "t": "I decided to be patient.",
+      "s": 18.06,
+      "e": 19.67
+    },
+    {
+      "t": "I walked to the information desk and asked, \"Excuse me, could you tell me what is happening with flight 204?\"",
+      "s": 19.89,
+      "e": 25.49
+    },
+    {
+      "t": "The woman explained, \"There was a storm, but the plane will leave at six. Here is a voucher for a free meal.\"",
+      "s": 25.72,
+      "e": 31.32
+    },
+    {
+      "t": "I was surprised!",
+      "s": 31.67,
+      "e": 32.79
+    },
+    {
+      "t": "While I was eating pasta, I met an older man who was traveling to the same city.",
+      "s": 32.94,
+      "e": 36.87
+    },
+    {
+      "t": "We talked for hours about food, music, and our families.",
+      "s": 37.03,
+      "e": 40.97
+    },
+    {
+      "t": "When we finally boarded, he said, \"You know, the delay wasn't so bad.\"",
+      "s": 41.15,
+      "e": 45.07
+    },
+    {
+      "t": "And he was right.",
+      "s": 45.25,
+      "e": 46.27
+    },
+    {
+      "t": "Useful phrases: \"Could you tell me what is happening?\" is polite.",
+      "s": 46.64,
+      "e": 50.64
+    },
+    {
+      "t": "\"What are my options?\" is perfect when plans change.",
+      "s": 50.78,
+      "e": 53.99
+    },
+    {
+      "t": "And \"It could be worse\" helps you stay positive.",
+      "s": 54.1,
+      "e": 57.28
+    },
+    {
+      "t": "Imagine you are at an airport right now.",
+      "s": 57.54,
+      "e": 59.95
+    },
+    {
+      "t": "Your flight is delayed.",
+      "s": 60.05,
+      "e": 61.52
+    },
+    {
+      "t": "Stay calm, smile, and say out loud: \"Excuse me, what are my options?\"",
+      "s": 61.65,
+      "e": 66.51
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why was the speaker traveling?",
+      "o": [
+        "To work",
+        "To visit a sister",
+        "To study"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What was the speaker doing when the announcement came?",
+      "o": [
+        "Sleeping",
+        "Shopping",
+        "Drinking coffee and reading a book"
+      ],
+      "a": 2
+    },
+    {
+      "q": "How long was the delay?",
+      "o": [
+        "Two hours",
+        "Six hours",
+        "Four hours"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What decision did the speaker make?",
+      "o": [
+        "To go home",
+        "To be patient",
+        "To complain loudly"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Why was the flight delayed?",
+      "o": [
+        "Because of a storm",
+        "Because of a technical problem",
+        "Because of a strike"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What did the airline give the speaker?",
+      "o": [
+        "A new ticket",
+        "A voucher for a free meal",
+        "A hotel room"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Who did the speaker meet?",
+      "o": [
+        "A friend from school",
+        "An older man going to the same city",
+        "The pilot"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What did the man say when they boarded?",
+      "o": [
+        "The delay wasn't so bad",
+        "I hate waiting",
+        "We are very late"
+      ],
+      "a": 0
+    },
+    {
+      "q": "Which phrase is perfect when plans change?",
+      "o": [
+        "Could you tell me what is happening?",
+        "What are my options?",
+        "It could be worse"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What is the main idea of the talk?",
+      "o": [
+        "Airlines never help passengers",
+        "Staying calm and polite can turn a bad situation into a good one",
+        "Flying is dangerous"
+      ],
+      "a": 1
+    }
+  ]
+}

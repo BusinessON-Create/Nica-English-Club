@@ -1,0 +1,229 @@
+{
+  "title": "My First Week in a New Country",
+  "audio": "audio.mp3",
+  "quizSize": 6,
+  "sentences": [
+    {
+      "t": "Picture this: you land in a new country.",
+      "s": 0,
+      "e": 2.82
+    },
+    {
+      "t": "It is late, the airport is crowded, and everyone is speaking fast.",
+      "s": 3.18,
+      "e": 7.21
+    },
+    {
+      "t": "You do not understand a single word.",
+      "s": 7.54,
+      "e": 10.0
+    },
+    {
+      "t": "That was my first night in Canada.",
+      "s": 10.36,
+      "e": 12.27
+    },
+    {
+      "t": "I had studied English for years, but real life was different.",
+      "s": 12.52,
+      "e": 16.13
+    },
+    {
+      "t": "The next morning, I went to a café and said, \"I want a coffee.\"",
+      "s": 16.33,
+      "e": 19.73
+    },
+    {
+      "t": "The waiter looked at me and said, \"Sure, what size?\"",
+      "s": 20.03,
+      "e": 22.9
+    },
+    {
+      "t": "I froze.",
+      "s": 23.27,
+      "e": 24.15
+    },
+    {
+      "t": "I had not practiced that part!",
+      "s": 24.4,
+      "e": 26.01
+    },
+    {
+      "t": "By Wednesday, I had made a small change.",
+      "s": 26.25,
+      "e": 28.54
+    },
+    {
+      "t": "I started asking, \"Sorry, could you say that again?\"",
+      "s": 28.76,
+      "e": 31.68
+    },
+    {
+      "t": "People were patient, and they spoke more slowly.",
+      "s": 31.94,
+      "e": 34.38
+    },
+    {
+      "t": "On Friday, I made my first friend.",
+      "s": 34.61,
+      "e": 36.91
+    },
+    {
+      "t": "She said, \"You are doing great!\"",
+      "s": 37.1,
+      "e": 39.04
+    },
+    {
+      "t": "I almost cried.",
+      "s": 39.39,
+      "e": 40.51
+    },
+    {
+      "t": "I realized something important.",
+      "s": 40.8,
+      "e": 42.61
+    },
+    {
+      "t": "Nobody expects you to be perfect.",
+      "s": 42.85,
+      "e": 44.79
+    },
+    {
+      "t": "They only want to understand you, and they like it when you try.",
+      "s": 45.06,
+      "e": 48.37
+    },
+    {
+      "t": "Here are three phrases for survival.",
+      "s": 48.67,
+      "e": 51.04
+    },
+    {
+      "t": "\"Could you say that again?\"",
+      "s": 51.47,
+      "e": 52.66
+    },
+    {
+      "t": "\"What does that mean?\"",
+      "s": 53.08,
+      "e": 54.04
+    },
+    {
+      "t": "And \"I'm still learning English.\"",
+      "s": 54.43,
+      "e": 56.58
+    },
+    {
+      "t": "Now imagine you are in that café.",
+      "s": 56.92,
+      "e": 58.98
+    },
+    {
+      "t": "The waiter is waiting.",
+      "s": 59.17,
+      "e": 60.31
+    },
+    {
+      "t": "Smile, and say out loud: \"Hi! Could I have a coffee, please?\"",
+      "s": 60.54,
+      "e": 64.29
+    },
+    {
+      "t": "Every mistake is a step forward.",
+      "s": 64.59,
+      "e": 66.77
+    }
+  ],
+  "questions": [
+    {
+      "q": "Where does the speaker ask you to imagine you land?",
+      "o": [
+        "In a new country",
+        "In a school",
+        "At home"
+      ],
+      "a": 0
+    },
+    {
+      "q": "In which country was the speaker's first night?",
+      "o": [
+        "Australia",
+        "Canada",
+        "Spain"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What was different from what the speaker expected?",
+      "o": [
+        "Real life was different from studying English",
+        "The food was bad",
+        "The weather was cold"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What did the speaker say to the waiter?",
+      "o": [
+        "Where is the bathroom?",
+        "I want a coffee",
+        "Hello, how are you?"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What did the waiter ask?",
+      "o": [
+        "What size?",
+        "What time?",
+        "Anything else?"
+      ],
+      "a": 0
+    },
+    {
+      "q": "Why did the speaker freeze?",
+      "o": [
+        "He or she was angry",
+        "He or she was sick",
+        "He or she had not practiced that part"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What question did the speaker start using by Wednesday?",
+      "o": [
+        "Please speak Spanish",
+        "Sorry, could you say that again?",
+        "I don't understand"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What happened on Friday?",
+      "o": [
+        "The speaker got a job",
+        "The speaker made a first friend",
+        "The speaker went home"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What did the speaker realize?",
+      "o": [
+        "Nobody expects you to be perfect",
+        "English is impossible",
+        "Everyone is angry at learners"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What is the main idea of the talk?",
+      "o": [
+        "You must speak perfectly before you travel",
+        "Cafés are scary places",
+        "Trying and asking for help is better than waiting to be perfect"
+      ],
+      "a": 2
+    }
+  ]
+}
