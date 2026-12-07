@@ -110,5 +110,40 @@
   "level": "A1",
   "desc": "Decir cómo te sientes y hablar en una farmacia.",
   "dur": "0:43"
+ },
+ {
+  "id": "a2-lost-wallet",
+  "title": "The Lost Wallet",
+  "level": "A2",
+  "desc": "Contar qué pasó cuando perdiste algo y pedir ayuda (pasado simple).",
+  "dur": "1:04"
+ },
+ {
+  "id": "a2-beach-imagine",
+  "title": "Imagine a Day at the Beach",
+  "level": "A2",
+  "desc": "Cierra los ojos e imagina un lugar para aprender a describirlo.",
+  "dur": "1:09"
+ },
+ {
+  "id": "a2-trip-plans",
+  "title": "My Plans for the Holiday",
+  "level": "A2",
+  "desc": "Hablar de tus planes con \"going to\".",
+  "dur": "0:56"
+ },
+ {
+  "id": "a2-two-cities",
+  "title": "Big City or Small Town?",
+  "level": "A2",
+  "desc": "Comparar lugares y contar tu experiencia (comparativos).",
+  "dur": "1:09"
+ },
+ {
+  "id": "a2-restaurant-problem",
+  "title": "A Problem at the Restaurant",
+  "level": "A2",
+  "desc": "Cómo quejarte con cortesía y resolver un problema.",
+  "dur": "1:03"
  }
 ]
