@@ -1,0 +1,209 @@
+{
+  "title": "I Don't Feel Well",
+  "audio": "audio.mp3",
+  "quizSize": 6,
+  "sentences": [
+    {
+      "t": "Today I am sick.",
+      "s": 0.17,
+      "e": 1.61
+    },
+    {
+      "t": "I go to the pharmacy.",
+      "s": 2.01,
+      "e": 3.33
+    },
+    {
+      "t": "Hello.",
+      "s": 3.76,
+      "e": 4.39
+    },
+    {
+      "t": "I don't feel well.",
+      "s": 4.64,
+      "e": 6.02
+    },
+    {
+      "t": "What's the problem?",
+      "s": 6.16,
+      "e": 7.3
+    },
+    {
+      "t": "I have a headache and a sore throat.",
+      "s": 7.47,
+      "e": 9.73
+    },
+    {
+      "t": "Do you have a fever?",
+      "s": 9.97,
+      "e": 11.16
+    },
+    {
+      "t": "No, I don't.",
+      "s": 11.42,
+      "e": 12.61
+    },
+    {
+      "t": "But I am very tired.",
+      "s": 13.03,
+      "e": 14.73
+    },
+    {
+      "t": "Take this medicine two times a day.",
+      "s": 14.93,
+      "e": 17.11
+    },
+    {
+      "t": "Drink a lot of water and rest.",
+      "s": 17.32,
+      "e": 19.47
+    },
+    {
+      "t": "Thank you.",
+      "s": 19.6,
+      "e": 20.29
+    },
+    {
+      "t": "How much is it?",
+      "s": 20.62,
+      "e": 21.47
+    },
+    {
+      "t": "Ten dollars.",
+      "s": 22.34,
+      "e": 23.28
+    },
+    {
+      "t": "Here you are.",
+      "s": 24.3,
+      "e": 24.97
+    },
+    {
+      "t": "Get well soon!",
+      "s": 25.18,
+      "e": 26.28
+    },
+    {
+      "t": "Let's review.",
+      "s": 27.51,
+      "e": 28.39
+    },
+    {
+      "t": "\"I don't feel well\" is a great phrase.",
+      "s": 29.17,
+      "e": 31.72
+    },
+    {
+      "t": "\"I have a headache\" tells the problem.",
+      "s": 32.26,
+      "e": 34.43
+    },
+    {
+      "t": "\"What's the problem?\" is a common question.",
+      "s": 34.95,
+      "e": 37.3
+    },
+    {
+      "t": "And \"Get well soon\" is a kind thing to say.",
+      "s": 37.7,
+      "e": 40.98
+    },
+    {
+      "t": "Take care of yourself!",
+      "s": 41.42,
+      "e": 42.62
+    }
+  ],
+  "questions": [
+    {
+      "q": "How does the speaker feel today?",
+      "o": [
+        "Happy",
+        "Sick",
+        "Hungry"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Where does he go?",
+      "o": [
+        "To the hospital",
+        "To school",
+        "To the pharmacy"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What is the first thing he says?",
+      "o": [
+        "I don't feel well",
+        "I need a taxi",
+        "I am fine"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What two problems does he have?",
+      "o": [
+        "A headache and a sore throat",
+        "A fever and a cough",
+        "A stomachache and a headache"
+      ],
+      "a": 0
+    },
+    {
+      "q": "Does he have a fever?",
+      "o": [
+        "Yes, a high one",
+        "No, he doesn't",
+        "He does not know"
+      ],
+      "a": 1
+    },
+    {
+      "q": "How does he feel besides the headache and sore throat?",
+      "o": [
+        "Very tired",
+        "Very angry",
+        "Very hungry"
+      ],
+      "a": 0
+    },
+    {
+      "q": "How many times a day does he take the medicine?",
+      "o": [
+        "One time",
+        "Two times",
+        "Three times"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What else does the pharmacist say to do?",
+      "o": [
+        "Run every day",
+        "Drink a lot of water and rest",
+        "Eat a lot of food"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Which phrase is a kind thing to say to a sick person?",
+      "o": [
+        "Get well soon",
+        "See you later",
+        "Nice to meet you"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What is the main idea of the talk?",
+      "o": [
+        "You can explain how you feel and ask for help",
+        "Medicine is very expensive",
+        "Pharmacies are always closed"
+      ],
+      "a": 0
+    }
+  ]
+}

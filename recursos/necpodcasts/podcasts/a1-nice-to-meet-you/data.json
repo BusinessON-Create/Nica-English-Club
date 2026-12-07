@@ -1,0 +1,234 @@
+{
+  "title": "Nice to Meet You",
+  "audio": "audio.mp3",
+  "quizSize": 6,
+  "sentences": [
+    {
+      "t": "Today is my first day in a new English class.",
+      "s": 0.14,
+      "e": 2.98
+    },
+    {
+      "t": "I am a little nervous.",
+      "s": 3.51,
+      "e": 4.89
+    },
+    {
+      "t": "Hi!",
+      "s": 5.14,
+      "e": 5.79
+    },
+    {
+      "t": "I'm Laura.",
+      "s": 5.85,
+      "e": 6.65
+    },
+    {
+      "t": "What's your name?",
+      "s": 6.82,
+      "e": 7.69
+    },
+    {
+      "t": "I'm Carlos.",
+      "s": 7.88,
+      "e": 8.87
+    },
+    {
+      "t": "Nice to meet you!",
+      "s": 8.87,
+      "e": 9.81
+    },
+    {
+      "t": "Nice to meet you too!",
+      "s": 9.88,
+      "e": 11.3
+    },
+    {
+      "t": "Where are you from?",
+      "s": 11.45,
+      "e": 12.46
+    },
+    {
+      "t": "I'm from Nicaragua.",
+      "s": 12.64,
+      "e": 13.8
+    },
+    {
+      "t": "And you?",
+      "s": 13.94,
+      "e": 14.42
+    },
+    {
+      "t": "I'm from Spain.",
+      "s": 14.64,
+      "e": 15.73
+    },
+    {
+      "t": "Cool!",
+      "s": 15.84,
+      "e": 16.7
+    },
+    {
+      "t": "Do you like the class?",
+      "s": 16.88,
+      "e": 18.07
+    },
+    {
+      "t": "Yes, I do.",
+      "s": 18.18,
+      "e": 19.34
+    },
+    {
+      "t": "It is fun!",
+      "s": 19.45,
+      "e": 20.33
+    },
+    {
+      "t": "After class, Laura says, \"See you tomorrow!\"",
+      "s": 20.73,
+      "e": 23.79
+    },
+    {
+      "t": "See you tomorrow!",
+      "s": 23.9,
+      "e": 25.0
+    },
+    {
+      "t": "I say, \"See you!\"",
+      "s": 25.21,
+      "e": 26.69
+    },
+    {
+      "t": "Look at these questions.",
+      "s": 27.11,
+      "e": 28.55
+    },
+    {
+      "t": "\"What's your name?\"",
+      "s": 29.05,
+      "e": 30.03
+    },
+    {
+      "t": "\"Where are you from?\"",
+      "s": 30.49,
+      "e": 31.51
+    },
+    {
+      "t": "\"And you?\"",
+      "s": 31.89,
+      "e": 32.45
+    },
+    {
+      "t": "\"And you?\" is a very powerful question.",
+      "s": 33.1,
+      "e": 35.86
+    },
+    {
+      "t": "It keeps the conversation going.",
+      "s": 36.08,
+      "e": 37.84
+    },
+    {
+      "t": "Today, try this with a friend.",
+      "s": 38.3,
+      "e": 40.19
+    },
+    {
+      "t": "Ask: \"Where are you from? And you?\"",
+      "s": 40.49,
+      "e": 43.31
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why is the speaker nervous?",
+      "o": [
+        "It is his first day in a new class",
+        "He is late for work",
+        "He has a test"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What is the girl's name?",
+      "o": [
+        "Ana",
+        "Laura",
+        "Maria"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What is the speaker's name?",
+      "o": [
+        "Carlos",
+        "Pedro",
+        "Luis"
+      ],
+      "a": 0
+    },
+    {
+      "q": "Where is Carlos from?",
+      "o": [
+        "Spain",
+        "Mexico",
+        "Nicaragua"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Where is Laura from?",
+      "o": [
+        "Spain",
+        "Nicaragua",
+        "Italy"
+      ],
+      "a": 0
+    },
+    {
+      "q": "Does Carlos like the class?",
+      "o": [
+        "No, it is boring",
+        "Yes, it is fun",
+        "He does not say"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What does Laura say after class?",
+      "o": [
+        "Goodbye forever!",
+        "See you tomorrow!",
+        "Call me later!"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Which question asks about your country?",
+      "o": [
+        "What's your name?",
+        "Do you like it?",
+        "Where are you from?"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Why is \"And you?\" a powerful question?",
+      "o": [
+        "It ends the conversation",
+        "It keeps the conversation going",
+        "It is very long"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What is the main idea of the talk?",
+      "o": [
+        "Simple questions help you start conversations",
+        "You should avoid talking in class",
+        "Spanish is easier than English"
+      ],
+      "a": 0
+    }
+  ]
+}

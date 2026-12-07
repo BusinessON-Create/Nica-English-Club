@@ -1,0 +1,194 @@
+{
+  "title": "At the Coffee Shop",
+  "audio": "audio.mp3",
+  "quizSize": 6,
+  "sentences": [
+    {
+      "t": "Hi! My name is Tom.",
+      "s": 0,
+      "e": 1.79
+    },
+    {
+      "t": "Every morning, I go to a coffee shop near my house.",
+      "s": 2.11,
+      "e": 4.93
+    },
+    {
+      "t": "I say, \"Good morning! Can I have a coffee, please?\"",
+      "s": 5.22,
+      "e": 8.13
+    },
+    {
+      "t": "The woman asks, \"Small or large?\"",
+      "s": 8.48,
+      "e": 10.86
+    },
+    {
+      "t": "\"Large, please.\"",
+      "s": 11.14,
+      "e": 11.97
+    },
+    {
+      "t": "She asks, \"Anything else?\"",
+      "s": 12.28,
+      "e": 13.98
+    },
+    {
+      "t": "I say, \"Yes, a sandwich. How much is it?\"",
+      "s": 14.33,
+      "e": 17.25
+    },
+    {
+      "t": "\"That is six dollars.\"",
+      "s": 18.18,
+      "e": 19.62
+    },
+    {
+      "t": "\"Here you are.\"",
+      "s": 19.93,
+      "e": 20.56
+    },
+    {
+      "t": "She smiles and says, \"Thank you! Have a nice day!\"",
+      "s": 20.92,
+      "e": 24.1
+    },
+    {
+      "t": "I say, \"You too!\"",
+      "s": 24.46,
+      "e": 25.97
+    },
+    {
+      "t": "These small phrases are very useful.",
+      "s": 26.32,
+      "e": 28.93
+    },
+    {
+      "t": "\"Can I have\" is polite.",
+      "s": 29.33,
+      "e": 30.94
+    },
+    {
+      "t": "\"How much is it?\" is easy and clear.",
+      "s": 31.3,
+      "e": 33.72
+    },
+    {
+      "t": "\"Here you are\" sounds natural.",
+      "s": 34.05,
+      "e": 35.77
+    },
+    {
+      "t": "Now you try.",
+      "s": 36.17,
+      "e": 37.05
+    },
+    {
+      "t": "Imagine you are at a coffee shop.",
+      "s": 37.3,
+      "e": 39.18
+    },
+    {
+      "t": "Say it out loud: \"Can I have a coffee, please?\"",
+      "s": 39.42,
+      "e": 42.13
+    },
+    {
+      "t": "Very good! Now you sound like a real English speaker!",
+      "s": 42.46,
+      "e": 46.34
+    }
+  ],
+  "questions": [
+    {
+      "q": "What is the speaker's name?",
+      "o": [
+        "Tom",
+        "Tim",
+        "Sam"
+      ],
+      "a": 0
+    },
+    {
+      "q": "When does he go to the coffee shop?",
+      "o": [
+        "Every night",
+        "Every morning",
+        "Only on weekends"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Where is the coffee shop?",
+      "o": [
+        "Near his school",
+        "Near his work",
+        "Near his house"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What size of coffee does he ask for?",
+      "o": [
+        "Small",
+        "Large",
+        "Medium"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What else does he order?",
+      "o": [
+        "A cake",
+        "A sandwich",
+        "A juice"
+      ],
+      "a": 1
+    },
+    {
+      "q": "How much is it?",
+      "o": [
+        "Six dollars",
+        "Ten dollars",
+        "Sixteen dollars"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What does the woman say at the end?",
+      "o": [
+        "Good night!",
+        "See you later!",
+        "Have a nice day!"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Which phrase is polite for asking for something?",
+      "o": [
+        "Give me",
+        "I want",
+        "Can I have"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What does \"How much is it?\" ask about?",
+      "o": [
+        "The time",
+        "The price",
+        "The place"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What is the main idea of the talk?",
+      "o": [
+        "Small phrases help you speak naturally in a shop",
+        "Coffee is better than tea in the morning",
+        "You must always order a large coffee"
+      ],
+      "a": 0
+    }
+  ]
+}

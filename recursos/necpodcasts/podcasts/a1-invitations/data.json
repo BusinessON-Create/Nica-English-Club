@@ -1,0 +1,219 @@
+{
+  "title": "Do You Want to Come?",
+  "audio": "audio.mp3",
+  "quizSize": 6,
+  "sentences": [
+    {
+      "t": "It is Friday afternoon.",
+      "s": 0.07,
+      "e": 1.54
+    },
+    {
+      "t": "My friend Ana calls me.",
+      "s": 1.89,
+      "e": 3.2
+    },
+    {
+      "t": "Hi, Sam!",
+      "s": 3.45,
+      "e": 4.36
+    },
+    {
+      "t": "What are you doing tomorrow?",
+      "s": 4.51,
+      "e": 5.78
+    },
+    {
+      "t": "Nothing special.",
+      "s": 5.92,
+      "e": 6.87
+    },
+    {
+      "t": "Why?",
+      "s": 7.05,
+      "e": 7.51
+    },
+    {
+      "t": "Do you want to come to the beach with us?",
+      "s": 7.58,
+      "e": 9.45
+    },
+    {
+      "t": "Yes, I'd love to!",
+      "s": 9.64,
+      "e": 11.23
+    },
+    {
+      "t": "What time?",
+      "s": 11.38,
+      "e": 12.03
+    },
+    {
+      "t": "At nine in the morning.",
+      "s": 12.11,
+      "e": 13.39
+    },
+    {
+      "t": "Great!",
+      "s": 13.39,
+      "e": 14.06
+    },
+    {
+      "t": "See you then!",
+      "s": 14.06,
+      "e": 14.78
+    },
+    {
+      "t": "Later, another friend sends me a message.",
+      "s": 15.25,
+      "e": 17.87
+    },
+    {
+      "t": "Do you want to go to the cinema on Sunday?",
+      "s": 18.1,
+      "e": 20.22
+    },
+    {
+      "t": "Sorry, I can't.",
+      "s": 20.3,
+      "e": 21.88
+    },
+    {
+      "t": "I have to work.",
+      "s": 21.88,
+      "e": 22.78
+    },
+    {
+      "t": "Maybe next time!",
+      "s": 23.05,
+      "e": 24.14
+    },
+    {
+      "t": "No problem!",
+      "s": 24.14,
+      "e": 25.08
+    },
+    {
+      "t": "Here are three useful phrases.",
+      "s": 25.48,
+      "e": 27.66
+    },
+    {
+      "t": "\"Do you want to come?\" is an invitation.",
+      "s": 28.35,
+      "e": 30.8
+    },
+    {
+      "t": "\"I'd love to!\" means yes, with energy.",
+      "s": 31.35,
+      "e": 34.35
+    },
+    {
+      "t": "\"Sorry, I can't. Maybe next time\" is a nice way to say no.",
+      "s": 34.97,
+      "e": 39.31
+    },
+    {
+      "t": "Now you try.",
+      "s": 39.85,
+      "e": 40.74
+    },
+    {
+      "t": "Invite a friend: \"Do you want to come?\"",
+      "s": 41.13,
+      "e": 43.4
+    }
+  ],
+  "questions": [
+    {
+      "q": "What day is it at the start?",
+      "o": [
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "a": 0
+    },
+    {
+      "q": "Who calls the speaker?",
+      "o": [
+        "His mother",
+        "His friend Ana",
+        "His teacher"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What is the speaker's name?",
+      "o": [
+        "Tom",
+        "Carlos",
+        "Sam"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Where do they want to go tomorrow?",
+      "o": [
+        "To the beach",
+        "To the cinema",
+        "To the park"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What time is the plan?",
+      "o": [
+        "Six in the morning",
+        "Nine in the morning",
+        "Nine at night"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Where does the other friend want to go?",
+      "o": [
+        "To the beach",
+        "To a restaurant",
+        "To the cinema"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Why can't the speaker go on Sunday?",
+      "o": [
+        "He is sick",
+        "He has to work",
+        "He is traveling"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Which phrase means yes, with energy?",
+      "o": [
+        "I'd love to!",
+        "Maybe next time",
+        "No problem"
+      ],
+      "a": 0
+    },
+    {
+      "q": "Which phrase is a nice way to say no?",
+      "o": [
+        "I don't want to",
+        "Never!",
+        "Sorry, I can't. Maybe next time"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What is the main idea of the talk?",
+      "o": [
+        "You can invite, accept and refuse politely",
+        "You must accept every invitation",
+        "Weekends are for working"
+      ],
+      "a": 0
+    }
+  ]
+}

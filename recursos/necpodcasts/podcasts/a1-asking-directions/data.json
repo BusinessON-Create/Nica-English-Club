@@ -1,0 +1,194 @@
+{
+  "title": "Excuse Me, Where Is the Bus Station?",
+  "audio": "audio.mp3",
+  "quizSize": 6,
+  "sentences": [
+    {
+      "t": "I am in a new city, and I am lost.",
+      "s": 0.12,
+      "e": 3.17
+    },
+    {
+      "t": "I see a man in the street.",
+      "s": 3.65,
+      "e": 5.2
+    },
+    {
+      "t": "I say, \"Excuse me! Where is the bus station?\"",
+      "s": 5.45,
+      "e": 8.41
+    },
+    {
+      "t": "He says, \"Go straight. Then turn left at the park.\"",
+      "s": 8.64,
+      "e": 12.06
+    },
+    {
+      "t": "I do not understand everything.",
+      "s": 12.37,
+      "e": 14.48
+    },
+    {
+      "t": "So I say, \"Sorry, can you repeat that, please?\"",
+      "s": 14.69,
+      "e": 17.69
+    },
+    {
+      "t": "He smiles and says it again, slowly.",
+      "s": 17.95,
+      "e": 20.98
+    },
+    {
+      "t": "\"Go straight. Turn left at the park. It is next to the pharmacy.\"",
+      "s": 21.34,
+      "e": 25.62
+    },
+    {
+      "t": "\"Thank you so much!\" I say.",
+      "s": 25.91,
+      "e": 28.1
+    },
+    {
+      "t": "\"No problem!\" he says.",
+      "s": 28.34,
+      "e": 29.76
+    },
+    {
+      "t": "Five minutes later, I see the bus station.",
+      "s": 30.13,
+      "e": 32.83
+    },
+    {
+      "t": "It is not far!",
+      "s": 32.95,
+      "e": 34.06
+    },
+    {
+      "t": "Remember these phrases.",
+      "s": 34.39,
+      "e": 35.97
+    },
+    {
+      "t": "\"Excuse me\" is a polite way to start.",
+      "s": 36.31,
+      "e": 38.84
+    },
+    {
+      "t": "\"Can you repeat that, please?\" is perfect when you do not understand.",
+      "s": 39.14,
+      "e": 42.99
+    },
+    {
+      "t": "And \"No problem\" is a friendly answer to \"Thank you.\"",
+      "s": 43.24,
+      "e": 46.73
+    },
+    {
+      "t": "Do not be shy.",
+      "s": 46.95,
+      "e": 48.18
+    },
+    {
+      "t": "People like to help.",
+      "s": 48.27,
+      "e": 49.44
+    },
+    {
+      "t": "Next time, ask: \"Excuse me, where is the bank?\"",
+      "s": 49.75,
+      "e": 53.08
+    }
+  ],
+  "questions": [
+    {
+      "q": "How does the speaker feel at the start?",
+      "o": [
+        "Lost",
+        "Tired",
+        "Angry"
+      ],
+      "a": 0
+    },
+    {
+      "q": "Who does he ask for help?",
+      "o": [
+        "A woman",
+        "A man",
+        "A police officer"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Where is the speaker going?",
+      "o": [
+        "The bank",
+        "The park",
+        "The bus station"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Where does he turn left?",
+      "o": [
+        "At the park",
+        "At the bank",
+        "At the pharmacy"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What does the speaker say when he does not understand?",
+      "o": [
+        "Stop, please",
+        "Can you repeat that, please?",
+        "I don't know"
+      ],
+      "a": 1
+    },
+    {
+      "q": "How does the man repeat the directions?",
+      "o": [
+        "Very fast",
+        "Loudly",
+        "Slowly"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What is next to the bus station?",
+      "o": [
+        "The pharmacy",
+        "The park",
+        "The bank"
+      ],
+      "a": 0
+    },
+    {
+      "q": "How long does it take to see the bus station?",
+      "o": [
+        "One hour",
+        "Five minutes",
+        "Ten minutes"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What is a friendly answer to \"Thank you\"?",
+      "o": [
+        "Excuse me",
+        "Sorry",
+        "No problem"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What is the main idea of the talk?",
+      "o": [
+        "Asking for help is easy with simple, polite phrases",
+        "You should never talk to strangers",
+        "Cities are always confusing"
+      ],
+      "a": 0
+    }
+  ]
+}
