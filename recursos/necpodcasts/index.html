@@ -159,69 +159,90 @@ header{position:sticky;top:0;z-index:30;margin:0 -18px;padding:12px 18px;backgro
 @media(max-width:480px){#me b{display:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
-/* ===== NUEVO DISEÑO HOME (solo pantalla principal) ===== */
-.live{margin-left:auto;display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line2);background:rgba(19,17,16,.7);border-radius:99px;padding:7px 14px;font:600 13px Figtree;color:var(--tx)}
-.live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 8px var(--ok)}
-#back:not([hidden])~.live{display:none}
-header{border-bottom:0}
-header img{width:54px;height:54px;object-fit:contain}
-header>div:first-of-type{padding-left:14px;border-left:1px solid var(--line2)}
-.hero{position:relative;border-radius:24px;overflow:hidden;padding:26px 22px 24px;margin:4px 0 16px;min-height:250px;background:linear-gradient(90deg,rgba(10,9,8,.96) 0%,rgba(10,9,8,.78) 52%,rgba(10,9,8,.15) 100%),url(hero.jpg) right center/cover no-repeat,radial-gradient(500px 260px at 90% 10%,rgba(240,180,41,.22),transparent 70%),#0e0c0a}
-.hero h1{font-size:clamp(34px,9vw,58px);line-height:1.02;margin:0 0 12px}
-.hero h1 span{display:block;color:var(--gold)}
-.hero .sub{font-size:clamp(16px,3.8vw,19px);max-width:360px;margin:0;color:#cfc8bb}
-.panel{border:1px solid var(--line2);border-radius:22px;padding:16px;background:linear-gradient(180deg,rgba(26,23,20,.9),rgba(14,12,10,.9));margin-bottom:16px}
-.ph{display:flex;align-items:center;gap:10px;margin-bottom:12px;font:600 15px 'Bricolage Grotesque';letter-spacing:.08em;text-transform:uppercase}
-.ph svg{width:22px;height:22px;fill:var(--gold)}
-.ph small{margin-left:auto;color:var(--mut);font:600 12px Figtree;letter-spacing:.08em}
-.lvs{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
-.lv{display:flex;flex-direction:column;align-items:center;gap:1px;border:1px solid var(--line2);background:linear-gradient(180deg,#1b1815,#110f0d);color:var(--tx);border-radius:14px;padding:10px 4px;cursor:pointer;transition:.2s;font-family:inherit}
-.lv b{font-size:clamp(16px,4.4vw,21px);line-height:1.1}
-.lv small{color:var(--mut);font:500 clamp(10px,2.6vw,12px) Figtree;white-space:nowrap}
-.lv:hover{border-color:var(--gold)}
-.lv.on{background:linear-gradient(180deg,var(--gold2),var(--gold) 55%,var(--gold3));border-color:var(--gold2);color:#0a0908;box-shadow:0 6px 22px rgba(240,180,41,.35)}
-.lv.on small{color:#2a1d05}
-.nb{display:inline-flex;margin-top:12px;color:var(--mut);text-decoration:none;font:600 14px Figtree;border:1px solid var(--line2);border-radius:99px;padding:7px 14px}
-.nb:hover{color:var(--gold);border-color:var(--gold)}
-.thumb{position:relative;overflow:hidden;display:grid;place-items:center;background:radial-gradient(circle at 16% 10%,var(--c1),transparent 60%),radial-gradient(circle at 92% 96%,var(--c2),transparent 58%),#1a1714}
-.thumb .lt{font:800 clamp(44px,12vw,70px)/1 'Bricolage Grotesque';color:rgba(10,9,8,.88);letter-spacing:-.06em;transform:rotate(-4deg)}
-.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.feat{display:grid;grid-template-columns:42% 1fr;border:1.5px solid var(--gold3);border-radius:22px;overflow:hidden;text-decoration:none;color:inherit;background:linear-gradient(135deg,#1a1510,#0e0c0a);box-shadow:0 0 34px rgba(240,180,41,.16);margin-bottom:26px;transition:.25s}
-.feat:hover{transform:translateY(-3px);box-shadow:0 0 44px rgba(240,180,41,.28)}
-.feat .thumb{min-height:200px}
-.badge{position:absolute;left:10px;top:12px;z-index:2;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#0a0908;border-radius:99px;padding:5px 11px;font:800 10px 'Bricolage Grotesque';letter-spacing:.06em}
-.fb{padding:16px 14px;display:flex;flex-direction:column;gap:8px}
-.fb h2{font-size:clamp(20px,5.2vw,28px);line-height:1.1;letter-spacing:-.02em}
-.fb p{color:var(--mut);font-size:13.5px;line-height:1.4}
-.fm{display:flex;align-items:center;gap:10px;color:var(--gold2);font:600 13px Figtree;margin-top:auto}
-.fm .lvpill{color:var(--tx);border-color:var(--line2);background:#0a0908}
-.fa{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.big{width:58px;height:58px;flex:none;border-radius:50%;display:grid;place-items:center;background:linear-gradient(180deg,var(--gold2),var(--gold3));color:#0a0908;box-shadow:0 8px 24px rgba(240,180,41,.4)}
-.big svg{width:28px;height:28px;fill:currentColor}
-.ln{font:800 11px 'Bricolage Grotesque';letter-spacing:.08em;color:var(--gold);text-align:center}
-.mh{display:flex;align-items:baseline;justify-content:space-between;margin:0 0 12px}
-.mh h2{font-size:clamp(24px,6vw,30px);letter-spacing:-.02em}
-.mh button{background:none;border:0;color:var(--gold);font:600 15px Figtree;cursor:pointer}
-.mg{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
-.mc{display:grid;grid-template-columns:40% 1fr;border:1px solid var(--line2);border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;background:linear-gradient(135deg,#17140f,#0e0c0a);min-height:112px;transition:.25s}
-.mc:hover{transform:translateY(-3px);border-color:var(--gold3)}
-.mc .mb{padding:12px;display:flex;flex-direction:column;justify-content:space-between;gap:6px}
-.mc h3{font-size:16px;line-height:1.15;letter-spacing:-.01em}
-.mc .row{display:flex;align-items:center;justify-content:space-between;color:var(--mut);font:600 12.5px Figtree}
-.ring{width:38px;height:38px;border-radius:50%;border:1.5px solid var(--gold);color:var(--gold);display:grid;place-items:center;flex:none}
-.ring svg{width:18px;height:18px;fill:currentColor}
-.ban{display:flex;align-items:center;gap:16px;margin-top:26px;border:1px solid var(--gold3);border-radius:20px;padding:16px 18px;background:linear-gradient(90deg,rgba(240,180,41,.14),rgba(14,12,10,.9))}
-.ban>svg{width:46px;height:46px;flex:none;fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.ban div{border-left:1px solid var(--line2);padding-left:16px;flex:1}
-.ban b{display:block;color:var(--gold);font-size:clamp(17px,4.6vw,22px)}
-.ban span{color:var(--tx);font-size:14px}
-.ban em{font:600 11px Figtree;letter-spacing:.14em;color:var(--mut);font-style:normal;text-align:right;border-bottom:1px solid var(--gold3);padding-bottom:6px}
-@media(max-width:520px){.ban em{display:none}.fb p{display:none}}
+/* ===== NUEVO DISEÑO HOME (todas las clases con prefijo n- para no chocar con el reproductor) ===== */
+header{border-bottom:0;flex-wrap:nowrap}
+header img{width:54px;height:54px;object-fit:contain;flex:none}
+header>div:first-of-type{padding-left:14px;border-left:1px solid var(--line2);min-width:0}
+header small{display:flex;align-items:center;gap:7px}
+.n-dot{flex:none;width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 8px var(--ok)}
+#me{flex:none}
+#me img,#me .av{box-shadow:0 0 0 2px rgba(240,180,41,.18)}
+.n-hero{position:relative;border-radius:24px;overflow:hidden;padding:30px 24px 28px;margin:4px 0 16px;min-height:270px;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(90deg,rgba(10,9,8,.97) 0%,rgba(10,9,8,.8) 48%,rgba(10,9,8,.1) 100%),url(hero.jpg) right center/cover no-repeat,#0e0c0a;border:1px solid var(--line)}
+.n-hero h1{font-size:clamp(34px,5.4vw,58px);line-height:1.02;margin:0 0 12px}
+.n-hero h1 span{display:block;color:var(--gold)}
+.n-hero p{font-size:clamp(16px,2.4vw,19px);max-width:380px;margin:0;color:#d4cdc0;line-height:1.5}
+.n-panel{border:1px solid var(--line2);border-radius:22px;padding:16px;background:linear-gradient(180deg,rgba(26,23,20,.9),rgba(14,12,10,.9));margin-bottom:16px}
+.n-ph{display:flex;align-items:center;gap:10px;margin-bottom:12px;font:600 15px 'Bricolage Grotesque';letter-spacing:.08em;text-transform:uppercase}
+.n-ph svg{width:22px;height:22px;fill:var(--gold);flex:none}
+.n-ph small{margin-left:auto;color:var(--mut);font:600 12px Figtree;letter-spacing:.08em}
+.n-lvs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.n-lv{display:flex;flex-direction:column;align-items:center;gap:1px;border:1px solid var(--line2);background:linear-gradient(180deg,#1b1815,#110f0d);color:var(--tx);border-radius:14px;padding:10px 2px;cursor:pointer;transition:.2s;font-family:inherit;min-width:0}
+.n-lv b{font-size:clamp(17px,4.6vw,21px);line-height:1.1}
+.n-lv small{color:var(--mut);font:500 12px Figtree;white-space:nowrap}
+.n-lv .n-s{display:none}
+.n-lv:hover{border-color:var(--gold)}
+.n-lv.on{background:linear-gradient(180deg,var(--gold2),var(--gold) 55%,var(--gold3));border-color:var(--gold2);color:#0a0908;box-shadow:0 6px 22px rgba(240,180,41,.35)}
+.n-lv.on small{color:#2a1d05}
+.n-book{display:inline-flex;align-items:center;gap:8px;margin-top:12px;color:var(--tx);text-decoration:none;font:600 14px Figtree;border:1px solid var(--line2);border-radius:99px;padding:8px 16px 8px 12px;background:rgba(10,9,8,.5)}
+.n-book svg{width:18px;height:18px;fill:none;stroke:var(--gold);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.n-book em{font-style:normal;color:var(--gold);font-weight:700}
+.n-book:hover{border-color:var(--gold)}
+.n-thumb{position:relative;overflow:hidden;display:grid;place-items:center;background:radial-gradient(circle at 16% 10%,var(--c1),transparent 60%),radial-gradient(circle at 92% 96%,var(--c2),transparent 58%),#1a1714}
+.n-thumb .lt{font:800 clamp(44px,12vw,70px)/1 'Bricolage Grotesque';color:rgba(10,9,8,.88);letter-spacing:-.06em;transform:rotate(-4deg)}
+.n-thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.n-feat{display:grid;grid-template-columns:42% minmax(0,1fr);border:1.5px solid var(--gold3);border-radius:22px;overflow:hidden;text-decoration:none;color:inherit;background:linear-gradient(135deg,#1a1510,#0e0c0a);box-shadow:0 0 34px rgba(240,180,41,.16);margin-bottom:26px;transition:.25s}
+.n-feat:hover{transform:translateY(-3px);box-shadow:0 0 44px rgba(240,180,41,.28)}
+.n-feat .n-thumb{min-height:220px}
+.n-badge{position:absolute;left:12px;top:12px;z-index:2;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#0a0908;border-radius:99px;padding:5px 11px;font:800 10px 'Bricolage Grotesque';letter-spacing:.06em}
+.n-fb{padding:20px 20px 18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.n-fb h2{font-size:clamp(22px,3.4vw,30px);line-height:1.1;letter-spacing:-.02em}
+.n-fb p{color:var(--mut);font-size:14px;line-height:1.45}
+.n-fa{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-top:auto}
+.n-fm{display:flex;align-items:center;flex-wrap:wrap;gap:8px 10px;color:var(--gold2);font:600 13px Figtree}
+.n-fm .lvpill{color:var(--tx);border-color:var(--line2);background:#0a0908}
+.n-go{display:flex;flex-direction:column;align-items:center;gap:6px;flex:none}
+.n-play{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(180deg,var(--gold2),var(--gold3));color:#0a0908;box-shadow:0 8px 24px rgba(240,180,41,.4)}
+.n-play svg{width:28px;height:28px;fill:currentColor}
+.n-go span{font:800 11px 'Bricolage Grotesque';letter-spacing:.08em;color:var(--gold);white-space:nowrap}
+.n-mh{display:flex;align-items:baseline;justify-content:space-between;margin:0 0 12px}
+.n-mh h2{font-size:clamp(24px,6vw,30px);letter-spacing:-.02em}
+.n-mh button{background:none;border:0;color:var(--gold);font:600 15px Figtree;cursor:pointer}
+.n-mg{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:640px){.n-mg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.n-mc{display:grid;grid-template-columns:38% minmax(0,1fr);border:1px solid var(--line2);border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;background:linear-gradient(135deg,#17140f,#0e0c0a);min-height:118px;transition:.25s}
+.n-mc:hover{transform:translateY(-3px);border-color:var(--gold3)}
+.n-mc .n-mb{padding:12px 14px;display:flex;flex-direction:column;justify-content:space-between;gap:8px;min-width:0}
+.n-mc h3{font-size:16px;line-height:1.2;letter-spacing:-.01em}
+.n-row{display:flex;align-items:center;justify-content:space-between;gap:8px;color:var(--mut);font:600 12.5px Figtree}
+.n-ring{width:38px;height:38px;border-radius:50%;border:1.5px solid var(--gold);color:var(--gold);display:grid;place-items:center;flex:none}
+.n-ring svg{width:18px;height:18px;fill:currentColor}
+.n-ban{display:flex;align-items:center;gap:16px;margin-top:26px;border:1px solid var(--gold3);border-radius:20px;padding:16px 18px;background:linear-gradient(90deg,rgba(240,180,41,.14),rgba(14,12,10,.9))}
+.n-ban>svg{width:44px;height:44px;flex:none;fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.n-ban div{border-left:1px solid var(--line2);padding-left:16px;flex:1;min-width:0}
+.n-ban b{display:block;color:var(--gold);font-size:clamp(17px,4.6vw,22px)}
+.n-ban span{color:var(--tx);font-size:14px}
+.n-ban em{font:600 11px Figtree;letter-spacing:.14em;color:var(--mut);font-style:normal;text-align:right;border-bottom:1px solid var(--gold3);padding-bottom:6px;white-space:nowrap}
+/* tablet */
+@media(max-width:760px){.n-hero{min-height:0}.n-fb{padding:16px}}
+/* celular */
+@media(max-width:560px){
+  header{gap:10px;padding:12px 0}header img{width:46px;height:46px}
+  header>div:first-of-type{padding-left:10px}header small{font-size:11px;line-height:1.25}
+  .n-hero{padding:168px 20px 22px;background:linear-gradient(180deg,rgba(10,9,8,0) 0,rgba(10,9,8,0) 90px,rgba(10,9,8,.92) 215px,#0e0c0a 100%),url(hero.jpg) top center/100% auto no-repeat,#0e0c0a}
+  .n-hero h1{font-size:clamp(30px,9vw,40px)}
+  #back{white-space:nowrap;padding:8px 12px;font-size:13px}
+  .n-panel{padding:14px 12px}
+  .n-lvs{gap:6px}.n-lv .n-e{display:none}.n-lv .n-s{display:inline}.n-lv small{font-size:11px}
+  .n-feat{grid-template-columns:1fr}
+  .n-feat .n-thumb{min-height:0;aspect-ratio:16/10}
+  .n-fb{padding:16px 16px 18px}
+  .n-ban em{display:none}
+}
 </style>
 </head>
 <body>
 <div class="wrap">
-<header><img src="logo.png" alt="Nica English Club"><div><b>NEC PODCASTS</b><small>Nica English Club · Training Room</small></div><a id="back" href="#/" hidden>← Podcasts</a><span class="live">Training Room</span><div id="me" hidden></div></header>
+<header><img src="logo.png" alt="Nica English Club"><div><b>NEC PODCASTS</b><small><i class="n-dot"></i><span>Nica English Club · Training Room</span></small></div><a id="back" href="#/" hidden>← Podcasts</a><div id="me" hidden></div></header>
 <main id="app"></main>
 <footer>No estudies inglés. Entrénalo.</footer>
 </div>
@@ -313,10 +334,12 @@ const FBC={apiKey:"AIzaSyCchgmeTjQdvsBzOJ9MWH6eJryvG83utAA",authDomain:"nicaengl
 const FBV='10.14.1',CL={st:'load',ref:null,fs:null,t:0,q:new Set()};
 const cloudLabel=()=>({ok:'☁ Guardado en tu cuenta',load:'Conectando con tu cuenta…',err:'No se pudo sincronizar ahora. Se guarda en este dispositivo.',noalumno:'No encontré tu ficha de alumno. Se guarda solo en este dispositivo.',off:'Solo en este dispositivo. <a href="https://app.nicaenglishclub.com" style="color:var(--gold)">Inicia sesión en la app</a> para guardarlo en tu cuenta.'}[CL.st]);
 const setLabel=()=>{const c=$('#cls');if(c)c.innerHTML=cloudLabel()};
-const showMe=(n,f)=>{const m=$('#me');if(!m)return;n=String(n||'').trim();if(!n&&!f){m.hidden=true;return}
+const showMe=(n,f,keep)=>{const m=$('#me');if(!m)return;n=String(n||'').trim();if(!n&&!f){m.hidden=true;LS.set('me',null);return}
+  if(!keep)LS.set('me',{n,f});
   const ini=(n[0]||'?').toUpperCase();
   m.innerHTML=(f?`<img src="${esc(f)}" alt="" referrerpolicy="no-referrer">`:`<span class="av">${esc(ini)}</span>`)+(n?`<b>${esc(n.split(/\s+/)[0])}</b>`:'');
   m.hidden=false;const im=m.querySelector('img');if(im)im.onerror=()=>{const a=document.createElement('span');a.className='av';a.textContent=ini;im.replaceWith(a)}};
+{const m=LS.get('me',null);if(m)showMe(m.n,m.f,true)}
 const refresh=()=>{setLabel();if(onSync)onSync();else if(!location.hash||location.hash==='#/')home()};
 const mergeL=(a,b)=>{const m=new Map();[...a,...b].forEach(x=>{const o=m.get(x.id);if(!o){m.set(x.id,x);return}
   if(o.del||x.del){m.set(x.id,{id:x.id,del:true});return}m.set(x.id,(o.tr&&o.tr.length)||!(x.tr&&x.tr.length)?o:x)});return[...m.values()].sort((p,q)=>p.id<q.id?-1:1)};
@@ -354,25 +377,26 @@ async function cloudInit(){
 /* ---------- Galería ---------- */
 const card=e=>{const b=LS.get('best:'+e.id,null),c=LV[e.level]||LV.A1;
   return `<a class="pc" href="#/p/${encodeURIComponent(e.id)}" style="--c1:${c[0]};--c2:${c[1]}"><div class="cv"><span class="lt">${esc(e.level)}</span><img src="logo.png" alt=""><i class="pb">${svg(IC.play)}</i></div><h3>${esc(e.title)}</h3><p>${esc(e.desc||'')}</p><small>${esc(e.dur||'')}${b!==null?' · Mejor '+b+'%':''}</small></a>`};
-const thumb=(e,extra='')=>{const c=LV[e.level]||LV.A1;
-  return `<div class="thumb ${extra}" style="--c1:${c[0]};--c2:${c[1]}"><span class="lt">${esc(e.level)}</span><img src="podcasts/${encodeURIComponent(e.id)}/cover.jpg" alt="" loading="lazy" onerror="this.remove()"></div>`};
+const thumb=(e,inner='')=>{const c=LV[e.level]||LV.A1;
+  return `<div class="n-thumb" style="--c1:${c[0]};--c2:${c[1]}">${inner}<span class="lt">${esc(e.level)}</span><img src="podcasts/${encodeURIComponent(e.id)}/cover.jpg" alt="" loading="lazy" onerror="this.remove()"></div>`};
+const BOOK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M9 8h7M9 12h5"/></svg>';
 const miniCard=e=>{const b=LS.get('best:'+e.id,null);
-  return `<a class="mc" href="#/p/${encodeURIComponent(e.id)}">${thumb(e)}<div class="mb"><h3>${esc(e.title)}</h3><div class="row"><span>${esc(e.dur||'')} · ${esc(e.level)}${b!==null?' · '+b+'%':''}</span><i class="ring">${svg(IC.play)}</i></div></div></a>`};
+  return `<a class="n-mc" href="#/p/${encodeURIComponent(e.id)}">${thumb(e)}<div class="n-mb"><h3>${esc(e.title)}</h3><div class="n-row"><span>${esc(e.dur||'')} · ${esc(e.level)}${b!==null?' · '+b+'%':''}</span><i class="n-ring">${svg(IC.play)}</i></div></div></a>`};
 let showAll=false;
 function home(){
   $('#back').hidden=true;document.title='NEC Podcasts · Nica English Club';
   const lv=LS.get('lvl','A1'),list=eps.filter(e=>e.level===lv),f=list[0],rest=list.slice(1),vis=showAll?rest:rest.slice(0,4);
   const cnt=l=>eps.filter(e=>e.level===l).length;
   const best=f?LS.get('best:'+f.id,null):null;
-  app.innerHTML=`<section class="hero"><h1>Train your ears.<span>Understand more.</span></h1><p class="sub">Listen to real situations, improve your comprehension and build confidence in English.</p></section>
-  <section class="panel"><div class="ph"><svg viewBox="0 0 24 24"><path d="M4 14h4v6H4zM10 8h4v12h-4zM16 3h4v17h-4z"/></svg>Choose your level<small>${LEVELS.length} LEVELS</small></div>
-  <div class="lvs">${LEVELS.map(l=>`<button class="lv${l===lv?' on':''}" data-l="${l}"><b>${l}</b><small>${cnt(l)||'—'} ${cnt(l)===1?'episode':'episodes'}</small></button>`).join('')}</div>
-  <a class="nb" href="#/cuaderno">📓 Mi cuaderno · ${eps.reduce((s,e)=>s+liveV(e.id).length,0)}</a></section>
-  ${f?`<a class="feat" href="#/p/${encodeURIComponent(f.id)}">${thumb(f).replace('<span class="lt">','<span class="badge">★ FEATURED EPISODE</span><span class="lt">')}<div class="fb"><h2>${esc(f.title)}</h2><p>${esc(f.desc||'')}</p><div class="fa"><div class="fm"><span>◷ ${esc(f.dur||'')} MIN</span><span class="lvpill">${esc(f.level)}</span>${best!==null?`<span>· ${best}%</span>`:''}</div><div><i class="big">${svg(IC.play)}</i><div class="ln">LISTEN NOW</div></div></div></div></a>
-  ${rest.length?`<div class="mh"><h2>More episodes</h2>${rest.length>4?`<button id="va">${showAll?'Show less':'View all →'}</button>`:''}</div><div class="mg">${vis.map(miniCard).join('')}</div>`:''}`
+  app.innerHTML=`<section class="n-hero"><h1>Train your ears.<span>Understand more.</span></h1><p>Listen to real situations, improve your comprehension and build confidence in English.</p></section>
+  <section class="n-panel"><div class="n-ph"><svg viewBox="0 0 24 24"><path d="M4 14h4v6H4zM10 8h4v12h-4zM16 3h4v17h-4z"/></svg>Choose your level<small>${LEVELS.length} LEVELS</small></div>
+  <div class="n-lvs">${LEVELS.map(l=>{const n=cnt(l);return `<button class="n-lv${l===lv?' on':''}" data-l="${l}"><b>${l}</b><small>${n||'—'}<span class="n-e"> ${n===1?'episode':'episodes'}</span><span class="n-s"> ep.</span></small></button>`}).join('')}</div>
+  <a class="n-book" href="#/cuaderno">${BOOK}Mi cuaderno <em>${eps.reduce((s,e)=>s+liveV(e.id).length,0)}</em></a></section>
+  ${f?`<a class="n-feat" href="#/p/${encodeURIComponent(f.id)}">${thumb(f,'<span class="n-badge">★ FEATURED EPISODE</span>')}<div class="n-fb"><h2>${esc(f.title)}</h2><p>${esc(f.desc||'')}</p><div class="n-fa"><div class="n-fm"><span>◷ ${esc(f.dur||'')} MIN</span><span class="lvpill">${esc(f.level)}</span>${best!==null?`<span>${best}%</span>`:''}</div><div class="n-go"><i class="n-play">${svg(IC.play)}</i><span>LISTEN NOW</span></div></div></div></a>
+  ${rest.length?`<div class="n-mh"><h2>More episodes</h2>${rest.length>4?`<button id="va">${showAll?'Show less':'View all →'}</button>`:''}</div><div class="n-mg">${vis.map(miniCard).join('')}</div>`:''}`
   :`<div class="empty"><b>Próximamente</b>Estamos preparando los podcasts de ${lv}.</div>`}
-  <div class="ban"><svg viewBox="0 0 24 24"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="7" rx="2"/><rect x="17" y="14" width="4" height="7" rx="2"/></svg><div><b>Listen. Repeat. Respond.</b><span>Don't just study English. Train it.</span></div><em>NICA ENGLISH CLUB</em></div>`;
-  app.querySelectorAll('.lv').forEach(b=>b.onclick=()=>{LS.set('lvl',b.dataset.l);showAll=false;home()});
+  <div class="n-ban"><svg viewBox="0 0 24 24"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="7" rx="2"/><rect x="17" y="14" width="4" height="7" rx="2"/></svg><div><b>Listen. Repeat. Respond.</b><span>Don't just study English. Train it.</span></div><em>NICA ENGLISH CLUB</em></div>`;
+  app.querySelectorAll('.n-lv').forEach(b=>b.onclick=()=>{LS.set('lvl',b.dataset.l);showAll=false;home()});
   const va=$('#va');if(va)va.onclick=()=>{showAll=!showAll;home()};
 }
 
