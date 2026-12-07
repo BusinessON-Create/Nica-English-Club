@@ -180,5 +180,40 @@
   "level": "B1",
   "desc": "Cómo manejar una llamada en inglés y pedir que hablen más despacio.",
   "dur": "1:10"
+ },
+ {
+  "id": "b2-failure-lesson",
+  "title": "What Failure Taught Me",
+  "level": "B2",
+  "desc": "Reflexionar sobre errores del pasado (condicional tipo 3).",
+  "dur": "1:07"
+ },
+ {
+  "id": "b2-asking-for-raise",
+  "title": "Asking for a Raise",
+  "level": "B2",
+  "desc": "Pedir un aumento con respeto y firmeza.",
+  "dur": "1:14"
+ },
+ {
+  "id": "b2-disagree-politely",
+  "title": "How to Disagree Without a Fight",
+  "level": "B2",
+  "desc": "Cómo expresar desacuerdo con diplomacia.",
+  "dur": "1:14"
+ },
+ {
+  "id": "b2-sleep-troubles",
+  "title": "Why You Cannot Sleep",
+  "level": "B2",
+  "desc": "Reportar información con pasiva y \"according to\".",
+  "dur": "1:20"
+ },
+ {
+  "id": "b2-idioms-day",
+  "title": "A Day Full of Idioms",
+  "level": "B2",
+  "desc": "Expresiones idiomáticas para sonar natural.",
+  "dur": "1:11"
  }
 ]
