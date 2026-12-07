@@ -1,0 +1,219 @@
+{
+  "title": "Big City or Small Town?",
+  "audio": "audio.mp3",
+  "quizSize": 6,
+  "sentences": [
+    {
+      "t": "Do you prefer a big city or a small town?",
+      "s": 0,
+      "e": 2.95
+    },
+    {
+      "t": "Let me tell you about my experience.",
+      "s": 3.17,
+      "e": 5.02
+    },
+    {
+      "t": "I grew up in a small town.",
+      "s": 5.3,
+      "e": 6.93
+    },
+    {
+      "t": "It was quiet, and everybody knew each other.",
+      "s": 7.16,
+      "e": 9.61
+    },
+    {
+      "t": "My neighbors were always kind.",
+      "s": 9.86,
+      "e": 11.7
+    },
+    {
+      "t": "The air was cleaner, and life was slower.",
+      "s": 11.9,
+      "e": 14.49
+    },
+    {
+      "t": "Then, at twenty, I moved to a big city.",
+      "s": 14.8,
+      "e": 17.67
+    },
+    {
+      "t": "Wow!",
+      "s": 17.93,
+      "e": 18.53
+    },
+    {
+      "t": "Everything was bigger, faster and louder.",
+      "s": 18.64,
+      "e": 21.43
+    },
+    {
+      "t": "There were more shops, more restaurants, and more people.",
+      "s": 21.69,
+      "e": 24.66
+    },
+    {
+      "t": "In the city, I found better jobs and more things to do.",
+      "s": 24.92,
+      "e": 28.08
+    },
+    {
+      "t": "But it was also more expensive and more stressful.",
+      "s": 28.25,
+      "e": 31.42
+    },
+    {
+      "t": "I missed my small town.",
+      "s": 31.72,
+      "e": 33.03
+    },
+    {
+      "t": "Now I live in a medium-sized town.",
+      "s": 33.37,
+      "e": 35.5
+    },
+    {
+      "t": "It is not as big as the city, and it is not as small as my village.",
+      "s": 35.64,
+      "e": 39.29
+    },
+    {
+      "t": "For me, it is the best of both worlds.",
+      "s": 39.4,
+      "e": 41.85
+    },
+    {
+      "t": "What about you?",
+      "s": 42.04,
+      "e": 42.76
+    },
+    {
+      "t": "Close your eyes and imagine two places.",
+      "s": 43.02,
+      "e": 45.55
+    },
+    {
+      "t": "Which one is more beautiful?",
+      "s": 45.76,
+      "e": 47.11
+    },
+    {
+      "t": "Which one is more relaxing?",
+      "s": 47.4,
+      "e": 49.01
+    },
+    {
+      "t": "Remember: add \"-er\" to short words: bigger, faster, cheaper.",
+      "s": 49.37,
+      "e": 54.93
+    },
+    {
+      "t": "Use \"more\" with long words: more expensive, more interesting.",
+      "s": 55.22,
+      "e": 59.65
+    },
+    {
+      "t": "And use \"than\" to compare: \"The city is bigger than my town.\"",
+      "s": 59.89,
+      "e": 64.1
+    },
+    {
+      "t": "Say it out loud: \"I think the city is better than the town, because...\"",
+      "s": 64.39,
+      "e": 68.58
+    }
+  ],
+  "questions": [
+    {
+      "q": "Where did the speaker grow up?",
+      "o": [
+        "In a small town",
+        "In a big city",
+        "On a farm"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What was life like in the small town?",
+      "o": [
+        "Quiet and slow",
+        "Dangerous",
+        "Loud and fast"
+      ],
+      "a": 0
+    },
+    {
+      "q": "How old was the speaker when he or she moved to the city?",
+      "o": [
+        "Thirty",
+        "Twenty",
+        "Ten"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What was the city like?",
+      "o": [
+        "Cleaner and slower",
+        "Smaller and quieter",
+        "Bigger, faster and louder"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What did the speaker find in the city?",
+      "o": [
+        "Cheaper houses",
+        "Fewer people",
+        "Better jobs and more things to do"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What was a problem in the city?",
+      "o": [
+        "There were no shops",
+        "It was too quiet",
+        "It was more expensive and stressful"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What did the speaker miss?",
+      "o": [
+        "School",
+        "The small town",
+        "The airport"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Where does the speaker live now?",
+      "o": [
+        "In a big city",
+        "In a medium-sized town",
+        "In a village"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Which sentence compares correctly?",
+      "o": [
+        "The city is bigger than my town.",
+        "The city is more big than my town.",
+        "The city is biggest than my town."
+      ],
+      "a": 0
+    },
+    {
+      "q": "What is the main idea of the talk?",
+      "o": [
+        "Comparing places helps you share your experience in English",
+        "Small towns have no jobs",
+        "Cities are always better than towns"
+      ],
+      "a": 0
+    }
+  ]
+}

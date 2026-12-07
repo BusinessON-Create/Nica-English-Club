@@ -1,0 +1,239 @@
+{
+  "title": "The Lost Wallet",
+  "audio": "audio.mp3",
+  "quizSize": 6,
+  "sentences": [
+    {
+      "t": "Last Saturday, I went shopping downtown.",
+      "s": 0.08,
+      "e": 2.59
+    },
+    {
+      "t": "It was a sunny afternoon, and the streets were full of people.",
+      "s": 2.9,
+      "e": 6.1
+    },
+    {
+      "t": "I bought a new shirt, and I had a big ice cream.",
+      "s": 6.39,
+      "e": 8.99
+    },
+    {
+      "t": "Everything was perfect.",
+      "s": 9.18,
+      "e": 10.8
+    },
+    {
+      "t": "Then I wanted to buy a bus ticket.",
+      "s": 11.27,
+      "e": 13.29
+    },
+    {
+      "t": "I put my hand in my pocket.",
+      "s": 13.63,
+      "e": 15.09
+    },
+    {
+      "t": "Nothing.",
+      "s": 15.42,
+      "e": 16.01
+    },
+    {
+      "t": "I looked in my bag.",
+      "s": 16.4,
+      "e": 17.45
+    },
+    {
+      "t": "Nothing again.",
+      "s": 17.75,
+      "e": 18.66
+    },
+    {
+      "t": "My wallet was gone!",
+      "s": 18.99,
+      "e": 20.21
+    },
+    {
+      "t": "Imagine my face.",
+      "s": 20.39,
+      "e": 21.66
+    },
+    {
+      "t": "My heart was beating so fast.",
+      "s": 21.66,
+      "e": 23.38
+    },
+    {
+      "t": "I thought, \"My money! My cards! My ID!\"",
+      "s": 23.38,
+      "e": 25.96
+    },
+    {
+      "t": "I took a deep breath and walked back to the ice cream shop.",
+      "s": 25.96,
+      "e": 29.55
+    },
+    {
+      "t": "I asked the man, \"Excuse me, did you see a brown wallet?\"",
+      "s": 29.84,
+      "e": 33.03
+    },
+    {
+      "t": "He smiled and said, \"Wait a minute.\"",
+      "s": 33.26,
+      "e": 35.03
+    },
+    {
+      "t": "He went inside and came back with my wallet!",
+      "s": 35.34,
+      "e": 37.75
+    },
+    {
+      "t": "I was so happy!",
+      "s": 37.89,
+      "e": 39.36
+    },
+    {
+      "t": "I said, \"Thank you so much! You are very kind.\"",
+      "s": 39.36,
+      "e": 42.18
+    },
+    {
+      "t": "He said, \"No problem. It happens to everyone.\"",
+      "s": 42.4,
+      "e": 44.77
+    },
+    {
+      "t": "Now, close your eyes for a second.",
+      "s": 45.03,
+      "e": 46.75
+    },
+    {
+      "t": "Imagine you lose something important.",
+      "s": 47.07,
+      "e": 48.94
+    },
+    {
+      "t": "What do you say?",
+      "s": 49.28,
+      "e": 50.03
+    },
+    {
+      "t": "Remember: \"Did you see\" is a good question.",
+      "s": 50.41,
+      "e": 53.33
+    },
+    {
+      "t": "\"Can you help me?\" is polite.",
+      "s": 53.65,
+      "e": 55.35
+    },
+    {
+      "t": "And \"I lost my\" tells the problem.",
+      "s": 55.61,
+      "e": 58.21
+    },
+    {
+      "t": "Say it out loud: \"Excuse me, I lost my phone. Can you help me?\"",
+      "s": 58.54,
+      "e": 62.34
+    },
+    {
+      "t": "Great job!",
+      "s": 62.63,
+      "e": 63.6
+    }
+  ],
+  "questions": [
+    {
+      "q": "When did the speaker go shopping?",
+      "o": [
+        "Yesterday",
+        "Last Saturday",
+        "Last Sunday"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Where did he go shopping?",
+      "o": [
+        "At school",
+        "Downtown",
+        "At the beach"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What did he buy?",
+      "o": [
+        "A new phone",
+        "A new hat",
+        "A new shirt"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What did he want to buy when he noticed the problem?",
+      "o": [
+        "A magazine",
+        "A bus ticket",
+        "A coffee"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What was missing?",
+      "o": [
+        "His phone",
+        "His wallet",
+        "His keys"
+      ],
+      "a": 1
+    },
+    {
+      "q": "How did he feel when he lost it?",
+      "o": [
+        "Bored",
+        "Sleepy",
+        "Worried"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Where did he go back to?",
+      "o": [
+        "The ice cream shop",
+        "The shirt shop",
+        "The bus station"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What question did he ask the man?",
+      "o": [
+        "Where is the bus station?",
+        "How much is the ice cream?",
+        "Did you see a brown wallet?"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What did the man say after the speaker said thank you?",
+      "o": [
+        "Please pay me",
+        "You must be more careful",
+        "It happens to everyone"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What is the main idea of the talk?",
+      "o": [
+        "Ice cream is better than clothes",
+        "Never go shopping on Saturdays",
+        "You can ask for help politely when you lose something"
+      ],
+      "a": 2
+    }
+  ]
+}

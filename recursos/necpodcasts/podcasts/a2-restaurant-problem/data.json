@@ -1,0 +1,199 @@
+{
+  "title": "A Problem at the Restaurant",
+  "audio": "audio.mp3",
+  "quizSize": 6,
+  "sentences": [
+    {
+      "t": "Last night, I went to a new restaurant with my cousin.",
+      "s": 0,
+      "e": 2.84
+    },
+    {
+      "t": "It was a small, cozy place with soft music.",
+      "s": 3.14,
+      "e": 6.13
+    },
+    {
+      "t": "The waiter gave us the menu.",
+      "s": 6.41,
+      "e": 7.71
+    },
+    {
+      "t": "I ordered chicken with rice, and my cousin ordered a vegetable soup.",
+      "s": 7.99,
+      "e": 11.38
+    },
+    {
+      "t": "We waited for twenty minutes.",
+      "s": 11.81,
+      "e": 13.52
+    },
+    {
+      "t": "Then the waiter came with our food.",
+      "s": 13.72,
+      "e": 15.43
+    },
+    {
+      "t": "But there was a problem.",
+      "s": 15.74,
+      "e": 17.1
+    },
+    {
+      "t": "My plate had fish, not chicken!",
+      "s": 17.46,
+      "e": 19.67
+    },
+    {
+      "t": "I was confused.",
+      "s": 19.9,
+      "e": 21.07
+    },
+    {
+      "t": "I did not get angry.",
+      "s": 21.39,
+      "e": 22.5
+    },
+    {
+      "t": "I called the waiter and said, \"Excuse me, I think there is a mistake. I ordered chicken, not fish.\"",
+      "s": 22.71,
+      "e": 28.38
+    },
+    {
+      "t": "He said, \"Oh, I am so sorry! Let me fix that right away.\"",
+      "s": 28.73,
+      "e": 32.56
+    },
+    {
+      "t": "Five minutes later, he brought the right dish, and he also gave us a free dessert!",
+      "s": 32.86,
+      "e": 37.24
+    },
+    {
+      "t": "My cousin said, \"Complaining politely works!\" and we both laughed.",
+      "s": 37.53,
+      "e": 41.59
+    },
+    {
+      "t": "Remember these phrases.",
+      "s": 41.98,
+      "e": 43.62
+    },
+    {
+      "t": "\"Excuse me, I think there is a mistake\" is polite.",
+      "s": 44.03,
+      "e": 47.29
+    },
+    {
+      "t": "\"I ordered this, not that\" explains the problem.",
+      "s": 47.77,
+      "e": 51.03
+    },
+    {
+      "t": "And \"Could you fix it, please?\" asks for a solution.",
+      "s": 51.38,
+      "e": 54.51
+    },
+    {
+      "t": "Imagine you are in this situation.",
+      "s": 54.96,
+      "e": 56.97
+    },
+    {
+      "t": "Stay calm, smile, and say it out loud: \"Excuse me, I think there is a mistake.\"",
+      "s": 57.27,
+      "e": 62.75
+    }
+  ],
+  "questions": [
+    {
+      "q": "Who did the speaker go with?",
+      "o": [
+        "A cousin",
+        "A teacher",
+        "A boss"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What was the restaurant like?",
+      "o": [
+        "Small and cozy with soft music",
+        "Big and loud",
+        "Old and dirty"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What did the speaker order?",
+      "o": [
+        "Fish with salad",
+        "Pasta",
+        "Chicken with rice"
+      ],
+      "a": 2
+    },
+    {
+      "q": "What did the cousin order?",
+      "o": [
+        "Vegetable soup",
+        "A salad",
+        "A burger"
+      ],
+      "a": 0
+    },
+    {
+      "q": "How long did they wait?",
+      "o": [
+        "Ten minutes",
+        "Twenty minutes",
+        "One hour"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What was the problem?",
+      "o": [
+        "The waiter was rude",
+        "The food was cold",
+        "The plate had fish, not chicken"
+      ],
+      "a": 2
+    },
+    {
+      "q": "How did the speaker react?",
+      "o": [
+        "Stayed calm and spoke politely",
+        "Got angry and shouted",
+        "Left the restaurant"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What did the waiter say?",
+      "o": [
+        "Let me fix that right away",
+        "Wait outside",
+        "That is your problem"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What extra thing did they get?",
+      "o": [
+        "Free dessert",
+        "A free drink",
+        "A free table"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What is the main idea of the talk?",
+      "o": [
+        "Restaurants are always slow",
+        "Never order fish",
+        "You can solve a problem by speaking politely"
+      ],
+      "a": 2
+    }
+  ]
+}

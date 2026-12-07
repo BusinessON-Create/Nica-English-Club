@@ -1,0 +1,219 @@
+{
+  "title": "My Plans for the Holiday",
+  "audio": "audio.mp3",
+  "quizSize": 6,
+  "sentences": [
+    {
+      "t": "Guess what?",
+      "s": 0,
+      "e": 1.02
+    },
+    {
+      "t": "Next month, I am going to travel to Granada!",
+      "s": 1.02,
+      "e": 3.84
+    },
+    {
+      "t": "I am so excited.",
+      "s": 3.97,
+      "e": 5.45
+    },
+    {
+      "t": "I am going to go with my best friend, Sofia.",
+      "s": 5.72,
+      "e": 7.85
+    },
+    {
+      "t": "We are going to take the bus on Friday morning.",
+      "s": 8.03,
+      "e": 9.99
+    },
+    {
+      "t": "What are we going to do there?",
+      "s": 10.25,
+      "e": 11.49
+    },
+    {
+      "t": "Well, first, we are going to visit the old cathedral.",
+      "s": 11.77,
+      "e": 14.45
+    },
+    {
+      "t": "Then we are going to walk around the main street and take a lot of photos.",
+      "s": 14.67,
+      "e": 18.27
+    },
+    {
+      "t": "Sofia is going to try a new street food every day.",
+      "s": 18.47,
+      "e": 21.4
+    },
+    {
+      "t": "And I am going to buy gifts for my family.",
+      "s": 21.56,
+      "e": 23.63
+    },
+    {
+      "t": "I am not going to spend too much money.",
+      "s": 23.88,
+      "e": 25.91
+    },
+    {
+      "t": "Well...",
+      "s": 26.13,
+      "e": 26.66
+    },
+    {
+      "t": "maybe a little!",
+      "s": 26.75,
+      "e": 27.58
+    },
+    {
+      "t": "On Sunday, we are going to take a boat on the lake.",
+      "s": 27.82,
+      "e": 30.43
+    },
+    {
+      "t": "Sofia is not going to like it, because she is afraid of water.",
+      "s": 30.67,
+      "e": 33.97
+    },
+    {
+      "t": "But I am going to take her hand, and we are going to be fine.",
+      "s": 34.28,
+      "e": 37.44
+    },
+    {
+      "t": "Let's review.",
+      "s": 37.77,
+      "e": 38.58
+    },
+    {
+      "t": "Use \"I am going to\" for your plans.",
+      "s": 38.99,
+      "e": 41.6
+    },
+    {
+      "t": "Use \"I am not going to\" for things you do not plan to do.",
+      "s": 41.89,
+      "e": 45.44
+    },
+    {
+      "t": "And ask: \"What are you going to do?\"",
+      "s": 45.7,
+      "e": 47.5
+    },
+    {
+      "t": "Now it is your turn.",
+      "s": 47.79,
+      "e": 49.08
+    },
+    {
+      "t": "Think about next weekend.",
+      "s": 49.27,
+      "e": 50.49
+    },
+    {
+      "t": "Say it out loud: \"This weekend, I am going to...\"",
+      "s": 50.68,
+      "e": 53.83
+    },
+    {
+      "t": "Have fun with your plans!",
+      "s": 54.16,
+      "e": 55.56
+    }
+  ],
+  "questions": [
+    {
+      "q": "Where is the speaker going next month?",
+      "o": [
+        "León",
+        "Granada",
+        "Managua"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Who is going with the speaker?",
+      "o": [
+        "A cousin",
+        "Sofia, a best friend",
+        "A brother"
+      ],
+      "a": 1
+    },
+    {
+      "q": "How are they going to travel?",
+      "o": [
+        "By plane",
+        "By bus",
+        "By car"
+      ],
+      "a": 1
+    },
+    {
+      "q": "When are they going to leave?",
+      "o": [
+        "Friday morning",
+        "Sunday afternoon",
+        "Saturday night"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What are they going to visit first?",
+      "o": [
+        "The old cathedral",
+        "The market",
+        "A museum"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What is Sofia going to try every day?",
+      "o": [
+        "A new street food",
+        "A new sport",
+        "A new language"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What is the speaker going to buy?",
+      "o": [
+        "Gifts for the family",
+        "Shoes",
+        "A new phone"
+      ],
+      "a": 0
+    },
+    {
+      "q": "What are they going to do on Sunday?",
+      "o": [
+        "Go to the beach",
+        "Stay at the hotel",
+        "Take a boat on the lake"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Why is Sofia not going to like the boat?",
+      "o": [
+        "She is tired",
+        "She is afraid of water",
+        "She is hungry"
+      ],
+      "a": 1
+    },
+    {
+      "q": "What is the main idea of the talk?",
+      "o": [
+        "Buses are better than boats",
+        "Trips are always expensive",
+        "We use \"going to\" to talk about plans"
+      ],
+      "a": 2
+    }
+  ]
+}
