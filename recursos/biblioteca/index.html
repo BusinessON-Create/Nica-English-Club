@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Recursos · Nica English Club</title>
+<title>Biblioteca VIP · Nica English Club</title>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#0d0b08;--card:#17140f;--line:#302a1e;--gold:#f0b429;--txt:#f6f1e7;--muted:#a89f8d}
@@ -42,14 +42,9 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
   <p id="cargando">Revisando tu cuenta…</p>
 
   <section id="acceso" hidden>
-    <h1>Recursos solo para alumnos</h1>
-    <p>Iniciá sesión y entrás aquí mismo.</p>
-    <button class="principal" id="google">Entrar con Google</button>
-    <input id="correo" type="email" placeholder="Correo" autocomplete="username">
-    <input id="clave" type="password" placeholder="Contraseña" autocomplete="current-password">
-    <button id="entrar">Entrar con correo</button>
+    <h1>Biblioteca solo para alumnos</h1>
     <p id="error" role="alert"></p>
-    <a class="volver" href="../../index.html">Ir al inicio</a>
+    <a class="volver" href="../../index.html?volver=biblioteca">Iniciar sesión</a>
   </section>
 
   <div id="contenido" hidden>
@@ -66,7 +61,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 
 <script type="module">
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js';
-import { initializeAuth, browserLocalPersistence, indexedDBLocalPersistence, browserPopupRedirectResolver, onAuthStateChanged, signInWithPopup, GoogleAuthProvider, signInWithEmailAndPassword, signOut } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js';
+import { initializeAuth, browserLocalPersistence, indexedDBLocalPersistence, browserPopupRedirectResolver, onAuthStateChanged, signOut } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js';
 import { getFirestore, collection, query, where, limit, getDocs, orderBy } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js';
 import { firebaseConfig } from '../../firebase-config.js';
 
@@ -77,7 +72,7 @@ const ADMIN = '95gusmg@gmail.com';
 const NIVELES = ['A1','A2','B1','B2','C1','Bonus'];
 const FRASES = ['Cada día que practicás, tu inglés avanza.','Equivocarte también es aprender.','Hablá primero, perfeccioná después.','Poco a poco, pero sin parar.','Tu yo del futuro te lo va a agradecer.'];
 const $ = id => document.getElementById(id);
-let recursos = [], nivel = 'A1', turno = Math.floor(Math.random() * FRASES.length);
+let rechazado = false, recursos = [], nivel = 'A1', turno = Math.floor(Math.random() * FRASES.length);
 
 const ver = id => ['cargando','acceso','contenido'].forEach(x => $(x).hidden = x !== id);
 const frase = () => $('frase').textContent = FRASES[turno++ % FRASES.length];
@@ -141,11 +136,15 @@ function dibujar() {
 }
 
 onAuthStateChanged(auth, async user => {
-  if (!user || user.isAnonymous) return ver('acceso');
+  if (!user || user.isAnonymous) {
+    if (rechazado) return ver('acceso');
+    return location.replace('../../index.html?volver=biblioteca');
+  }
   ver('cargando');
   try {
     const alumno = await buscarAlumno(user);
     if (!alumno || alumno.suspendido) {
+      rechazado = true;
       await signOut(auth);
       $('error').textContent = alumno ? 'Tu acceso está en pausa. Hablá con tu coach.' : 'Esa cuenta no está en la lista de alumnos.';
       return;
@@ -164,12 +163,6 @@ onAuthStateChanged(auth, async user => {
   }
 });
 
-const intentar = async fn => {
-  $('error').textContent = '';
-  try { await fn(); } catch (e) { console.error(e); $('error').textContent = 'No se pudo entrar. Revisá tus datos.'; }
-};
-$('google').onclick = () => intentar(() => signInWithPopup(auth, new GoogleAuthProvider()));
-$('entrar').onclick = () => intentar(() => signInWithEmailAndPassword(auth, $('correo').value.trim(), $('clave').value));
 </script>
 </body>
 </html>
