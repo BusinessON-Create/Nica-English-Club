@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recursos · Nica English Club</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0b08;--card:#17140f;--line:#302a1e;--gold:#f0b429;--txt:#f6f1e7;--muted:#a89f8d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font:16px/1.5 Figtree,system-ui,sans-serif}
+main{max-width:720px;margin:auto;padding:16px}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.15}
+[hidden]{display:none!important}
+header{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px}
+#foto{width:64px;height:64px;border-radius:50%;border:2px solid var(--gold);object-fit:cover;display:grid;place-items:center;font-size:26px;flex:none;overflow:hidden}
+#foto img{width:100%;height:100%;object-fit:cover}
+h1{font-size:22px}
+#frase{color:var(--gold);font-weight:600}
+.volver{color:var(--muted);display:inline-block;margin-bottom:12px;text-decoration:none}
+h2{margin:28px 0 12px;font-size:26px}
+.niveles{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:8px}
+button,input{font:inherit;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--txt);padding:12px}
+button{cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.niveles button b{display:block;font-size:20px}
+.niveles button small{color:var(--muted)}
+.niveles button.on,.principal{background:var(--gold);color:#1b1406;border-color:var(--gold);font-weight:600}
+.niveles button.on small{color:#1b1406}
+#lista{display:grid;gap:10px;margin-top:16px}
+.rec{display:flex;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;color:var(--txt);text-decoration:none;min-height:96px}
+.rec:hover{border-color:var(--gold)}
+.portada{width:96px;flex:none;display:grid;place-items:center;font:800 26px 'Bricolage Grotesque',sans-serif;color:var(--gold);background:radial-gradient(circle at 30% 20%,#5a4314,#1d170b 75%)}
+.rec div:last-child{padding:14px;align-self:center}
+.vacio{color:var(--muted);padding:16px;border:1px dashed var(--line);border-radius:18px}
+#acceso{max-width:360px;margin:12vh auto;display:grid;gap:10px;text-align:center}
+#error{color:#ff9b8a}
+</style>
+</head>
+<body>
+<main>
+  <p id="cargando">Revisando tu cuenta…</p>
+
+  <section id="acceso" hidden>
+    <h1>Recursos solo para alumnos</h1>
+    <p>Iniciá sesión y entrás aquí mismo.</p>
+    <button class="principal" id="google">Entrar con Google</button>
+    <input id="correo" type="email" placeholder="Correo" autocomplete="username">
+    <input id="clave" type="password" placeholder="Contraseña" autocomplete="current-password">
+    <button id="entrar">Entrar con correo</button>
+    <p id="error" role="alert"></p>
+    <a class="volver" href="../../index.html">Ir al inicio</a>
+  </section>
+
+  <div id="contenido" hidden>
+    <a class="volver" href="../../index.html">‹ Volver al inicio</a>
+    <header>
+      <div id="foto"></div>
+      <div><h1 id="nombre"></h1><p id="frase"></p></div>
+    </header>
+    <h2>Inglés general</h2>
+    <div class="niveles" id="niveles"></div>
+    <div id="lista"></div>
+  </div>
+</main>
+
+<script type="module">
+import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js';
+import { getAuth, onAuthStateChanged, signInWithPopup, GoogleAuthProvider, signInWithEmailAndPassword, signOut } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js';
+import { getFirestore, collection, query, where, limit, getDocs, orderBy } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js';
+import { firebaseConfig } from '../../firebase-config.js';
+
+const app = initializeApp(firebaseConfig), auth = getAuth(app), db = getFirestore(app);
+const ADMIN = '95gusmg@gmail.com';
+const NIVELES = ['A1','A2','B1','B2','C1','Otros'];
+const FRASES = ['Cada día que practicás, tu inglés avanza.','Equivocarte también es aprender.','Hablá primero, perfeccioná después.','Poco a poco, pero sin parar.','Tu yo del futuro te lo va a agradecer.'];
+const $ = id => document.getElementById(id);
+let recursos = [], nivel = 'A1', turno = Math.floor(Math.random() * FRASES.length);
+
+const ver = id => ['cargando','acceso','contenido'].forEach(x => $(x).hidden = x !== id);
+const frase = () => $('frase').textContent = FRASES[turno++ % FRASES.length];
+frase(); setInterval(frase, 9000);
+
+async function buscarAlumno(user) {
+  const col = collection(db, 'alumnos'), mail = (user.email || '').toLowerCase();
+  let s = await getDocs(query(col, where('uid','==',user.uid), limit(1)));
+  if (s.empty && mail) s = await getDocs(query(col, where('email','==',mail), limit(1)));
+  if (!s.empty) return s.docs[0].data();
+  return mail === ADMIN ? { nombre: user.displayName || 'Coach' } : null;
+}
+
+function encabezado(a, user) {
+  const nombre = a.nombre || user.displayName || 'Alumno';
+  $('nombre').textContent = 'Hola, ' + nombre;
+  let url = a.foto || user.photoURL || '';
+  const drive = url.includes('drive.google.com') && url.match(/\/d\/([^/]+)|id=([^&]+)/);
+  if (drive) url = 'https://lh3.googleusercontent.com/d/' + (drive[1] || drive[2]);
+  const caja = $('foto'), inicial = nombre.charAt(0).toUpperCase();
+  caja.textContent = inicial;
+  if (url) {
+    const img = new Image();
+    img.alt = ''; img.referrerPolicy = 'no-referrer';
+    img.onload = () => caja.replaceChildren(img);
+    img.src = url;
+  }
+}
+
+const nivelDe = r => NIVELES.includes(r.nivel) ? r.nivel : 'Otros';
+
+function enlaceSeguro(u) {
+  try {
+    const x = new URL(u, new URL('../../', location.href));
+    return /^https?:$/.test(x.protocol) ? x.href : null;
+  } catch { return null; }
+}
+
+function dibujar() {
+  $('niveles').replaceChildren(...NIVELES.map(n => {
+    const b = document.createElement('button'), t = document.createElement('b'), c = document.createElement('small');
+    const total = recursos.filter(r => nivelDe(r) === n).length;
+    t.textContent = n; c.textContent = total + (total === 1 ? ' recurso' : ' recursos');
+    b.append(t, c); b.className = n === nivel ? 'on' : '';
+    b.onclick = () => { nivel = n; dibujar(); };
+    return b;
+  }));
+  const items = recursos.filter(r => nivelDe(r) === nivel && enlaceSeguro(r.url)).map(r => {
+    const a = document.createElement('a'), p = document.createElement('div'), d = document.createElement('div'), h = document.createElement('h3');
+    a.className = 'rec'; a.href = enlaceSeguro(r.url); a.target = '_blank'; a.rel = 'noopener';
+    p.className = 'portada'; p.textContent = nivel === 'Otros' ? '★' : nivel;
+    h.textContent = r.titulo || 'Recurso'; d.append(h); a.append(p, d);
+    return a;
+  });
+  if (!items.length) {
+    const v = document.createElement('p');
+    v.className = 'vacio'; v.textContent = 'Todavía no hay recursos aquí. Probá otro nivel.';
+    items.push(v);
+  }
+  $('lista').replaceChildren(...items);
+}
+
+onAuthStateChanged(auth, async user => {
+  if (!user || user.isAnonymous) return ver('acceso');
+  ver('cargando');
+  try {
+    const alumno = await buscarAlumno(user);
+    if (!alumno) {
+      await signOut(auth);
+      $('error').textContent = 'Esa cuenta no está en la lista de alumnos.';
+      return;
+    }
+    const s = await getDocs(query(collection(db, 'enlaces'), orderBy('fecha','desc')));
+    recursos = s.docs.map(d => d.data());
+    encabezado(alumno, user); dibujar(); ver('contenido');
+  } catch (e) {
+    console.error(e); ver('acceso');
+    $('error').textContent = 'No se pudo cargar. Revisá tu internet e intentá de nuevo.';
+  }
+});
+
+const intentar = async fn => {
+  $('error').textContent = '';
+  try { await fn(); } catch (e) { console.error(e); $('error').textContent = 'No se pudo entrar. Revisá tus datos.'; }
+};
+$('google').onclick = () => intentar(() => signInWithPopup(auth, new GoogleAuthProvider()));
+$('entrar').onclick = () => intentar(() => signInWithEmailAndPassword(auth, $('correo').value.trim(), $('clave').value));
+</script>
+</body>
+</html>
