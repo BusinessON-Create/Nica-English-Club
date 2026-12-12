@@ -65,14 +65,16 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 </main>
 
 <script type="module">
-import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js';
-import { getAuth, onAuthStateChanged, signInWithPopup, GoogleAuthProvider, signInWithEmailAndPassword, signOut } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js';
-import { getFirestore, collection, query, where, limit, getDocs, orderBy } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js';
+import { initializeApp } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js';
+import { initializeAuth, browserLocalPersistence, indexedDBLocalPersistence, browserPopupRedirectResolver, onAuthStateChanged, signInWithPopup, GoogleAuthProvider, signInWithEmailAndPassword, signOut } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js';
+import { getFirestore, collection, query, where, limit, getDocs, orderBy } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js';
 import { firebaseConfig } from '../../firebase-config.js';
 
-const app = initializeApp(firebaseConfig), auth = getAuth(app), db = getFirestore(app);
+const app = initializeApp(firebaseConfig), db = getFirestore(app);
+// Misma forma de guardar la sesión que la página principal
+const auth = initializeAuth(app, { persistence: [browserLocalPersistence, indexedDBLocalPersistence], popupRedirectResolver: browserPopupRedirectResolver });
 const ADMIN = '95gusmg@gmail.com';
-const NIVELES = ['A1','A2','B1','B2','C1','Otros'];
+const NIVELES = ['A1','A2','B1','B2','C1','Bonus'];
 const FRASES = ['Cada día que practicás, tu inglés avanza.','Equivocarte también es aprender.','Hablá primero, perfeccioná después.','Poco a poco, pero sin parar.','Tu yo del futuro te lo va a agradecer.'];
 const $ = id => document.getElementById(id);
 let recursos = [], nivel = 'A1', turno = Math.floor(Math.random() * FRASES.length);
@@ -85,7 +87,7 @@ async function buscarAlumno(user) {
   const col = collection(db, 'alumnos'), mail = (user.email || '').toLowerCase();
   let s = await getDocs(query(col, where('uid','==',user.uid), limit(1)));
   if (s.empty && mail) s = await getDocs(query(col, where('email','==',mail), limit(1)));
-  if (!s.empty) return s.docs[0].data();
+  if (!s.empty) return { ...s.docs[0].data(), id: s.docs[0].id };
   return mail === ADMIN ? { nombre: user.displayName || 'Coach' } : null;
 }
 
@@ -105,7 +107,7 @@ function encabezado(a, user) {
   }
 }
 
-const nivelDe = r => NIVELES.includes(r.nivel) ? r.nivel : 'Otros';
+const nivelDe = r => NIVELES.includes(r.nivel) ? r.nivel : 'Bonus';
 
 function enlaceSeguro(u) {
   try {
@@ -126,7 +128,7 @@ function dibujar() {
   const items = recursos.filter(r => nivelDe(r) === nivel && enlaceSeguro(r.url)).map(r => {
     const a = document.createElement('a'), p = document.createElement('div'), d = document.createElement('div'), h = document.createElement('h3');
     a.className = 'rec'; a.href = enlaceSeguro(r.url); a.target = '_blank'; a.rel = 'noopener';
-    p.className = 'portada'; p.textContent = nivel === 'Otros' ? '★' : nivel;
+    p.className = 'portada'; p.textContent = nivel === 'Bonus' ? '★' : nivel;
     h.textContent = r.titulo || 'Recurso'; d.append(h); a.append(p, d);
     return a;
   });
@@ -143,13 +145,18 @@ onAuthStateChanged(auth, async user => {
   ver('cargando');
   try {
     const alumno = await buscarAlumno(user);
-    if (!alumno) {
+    if (!alumno || alumno.suspendido) {
       await signOut(auth);
-      $('error').textContent = 'Esa cuenta no está en la lista de alumnos.';
+      $('error').textContent = alumno ? 'Tu acceso está en pausa. Hablá con tu coach.' : 'Esa cuenta no está en la lista de alumnos.';
       return;
     }
     const s = await getDocs(query(collection(db, 'enlaces'), orderBy('fecha','desc')));
     recursos = s.docs.map(d => d.data());
+    // Deja la sesión marcada igual que la página principal, para que al volver no pida entrar otra vez
+    try {
+      localStorage.setItem('nica_sesion_activa', 'true');
+      if (alumno.id) localStorage.setItem('nica_alumno_id', alumno.id);
+    } catch {}
     encabezado(alumno, user); dibujar(); ver('contenido');
   } catch (e) {
     console.error(e); ver('acceso');
