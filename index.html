@@ -8295,11 +8295,12 @@ window.renderEnlacesAdmin = () => {
   const cont = document.getElementById('enlaces-contador'); if (cont) cont.textContent = enlacesCacheAdmin.length ? '(' + enlacesCacheAdmin.length + ')' : '';
   if (!items.length) { list.innerHTML = '<p class="form-hint">' + (enlacesCacheAdmin.length ? 'Ningún enlace coincide con la búsqueda.' : 'Aún no hay enlaces publicados.') + '</p>'; return; }
   const e = escNeclub;
-  list.innerHTML = items.map(x => `<div class="enlace-fila"><div class="enlace-info"><span class="enlace-titulo">${e(x.titulo)}</span><span class="enlace-url">${e(x.url)}</span></div><div class="enlace-acciones"><button class="ico-btn" style="color:var(--blue); border-color:rgba(77,159,255,0.2)" title="Editar" data-id="${e(x.id)}" onclick="editarEnlaceAdmin(this.dataset.id)"><i class="fa-solid fa-pen"></i></button><button class="ico-btn" style="color:var(--red); border-color:rgba(255,92,92,0.2)" title="Borrar" data-id="${e(x.id)}" onclick="borrarEnlaceAdmin(this.dataset.id)"><i class="fa-solid fa-trash"></i></button></div></div>`).join('');
+  list.innerHTML = items.map(x => `<div class="enlace-fila"><div class="enlace-info"><span class="enlace-titulo">${e(x.titulo)}${x.nivel ? ' · ' + e(x.nivel) : ''}</span><span class="enlace-url">${e(x.url)}</span></div><div class="enlace-acciones"><button class="ico-btn" style="color:var(--blue); border-color:rgba(77,159,255,0.2)" title="Editar" data-id="${e(x.id)}" onclick="editarEnlaceAdmin(this.dataset.id)"><i class="fa-solid fa-pen"></i></button><button class="ico-btn" style="color:var(--red); border-color:rgba(255,92,92,0.2)" title="Borrar" data-id="${e(x.id)}" onclick="borrarEnlaceAdmin(this.dataset.id)"><i class="fa-solid fa-trash"></i></button></div></div>`).join('');
 };
 window.editarEnlaceAdmin = (id) => {
   const x = enlacesCacheAdmin.find(z => z.id === id); if (!x) return;
   prepararEdicionEnlace(id, x.titulo || '', x.url || '');
+  const sel = document.getElementById('link-nivel'); if (sel) sel.value = x.nivel || '';
   try { document.getElementById('link-titulo').scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (er) {}
 };
 window.borrarEnlaceAdmin = async (id) => {
@@ -8767,8 +8768,9 @@ window.prepararEdicionEnlace = (id, t, u) => {
 window.guardarEnlace = async () => {
   const t = document.getElementById('link-titulo').value, u = document.getElementById('link-url').value, id = document.getElementById('enlace-id-edicion').value;
   if(!t || !u) return;
-  if(id) await updateDoc(doc(db, 'enlaces', id), { titulo:t, url:u });
-  else await addDoc(collection(db,'enlaces'), { titulo:t, url:u, fecha:Date.now() });
+  const sel = document.getElementById('link-nivel'), extra = sel ? { nivel: sel.value } : {};
+  if(id) await updateDoc(doc(db, 'enlaces', id), { titulo:t, url:u, ...extra });
+  else await addDoc(collection(db,'enlaces'), { titulo:t, url:u, ...extra, fecha:Date.now() });
   location.reload();
 };
 window.cerrarSesion = () => { if (latidoInterval) clearInterval(latidoInterval); if (unsubChat) unsubChat(); if (sessionActiva) necBorrarCacheAlumno(sessionActiva.id); localStorage.removeItem('nica_sesion_activa'); localStorage.removeItem('nica_alumno_id'); localStorage.removeItem('nica_ultima_pantalla'); signOut(auth).then(() => location.reload()); };
