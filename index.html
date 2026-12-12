@@ -2072,6 +2072,7 @@ select.admin-input option{background:#1d1912;color:#fff}
       </div>
       <div class="side-drawer-list">
         <!-- Se llena solo desde Firestore (menu_categorias / menu_botones). Si aún no existe, se muestra el menú por defecto. -->
+        <button class="side-drawer-item premium" onclick="window.location.href='./recursos/biblioteca/index.html'"><i class="fa-solid fa-gem"></i> Biblioteca VIP <i class="fa-solid fa-star premium-star"></i></button>
         <div id="drawer-menu-dinamico"></div>
         <button class="side-drawer-item" id="drawer-item-install" onclick="toggleSideDrawer(false); instalarAppPwa();"><i class="fa-solid fa-download"></i> Instalar App</button>
         <button class="side-drawer-item logout-item" onclick="toggleSideDrawer(false); confirmarSalir();"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</button>
@@ -2982,6 +2983,15 @@ aplicarLogo();
 
 // ===== RESTAURAR SESIÓN (evita pedir login otra vez si ya había una sesión activa) =====
 let sesionYaResuelta = false;
+// Si se llegó desde la Biblioteca (?volver=biblioteca), se regresa allá después de entrar
+if (new URLSearchParams(location.search).get('volver') === 'biblioteca') sessionStorage.setItem('nica_volver', '1');
+else sessionStorage.removeItem('nica_volver');
+function volverABiblioteca() {
+  if (!sessionStorage.getItem('nica_volver') || !auth.currentUser || auth.currentUser.isAnonymous) return false;
+  sessionStorage.removeItem('nica_volver');
+  location.replace('./recursos/biblioteca/index.html');
+  return true;
+}
 onAuthStateChanged(auth, async (user) => {
   if (sesionYaResuelta) return;
   sesionYaResuelta = true;
@@ -3042,6 +3052,8 @@ async function restaurarSesion(user) {
     sessionStorage.removeItem('nica_aviso_suspension');
     showModal('Cuenta suspendida', 'Tu acceso está en pausa por ahora. Habla con tu coach o con la administración para reactivarlo.');
   }
+
+  if (destino && volverABiblioteca()) return;
 
   if (destino && destino.screen === 's-admin') {
     await asegurarPanelAdminHTML();
@@ -3158,6 +3170,7 @@ async function entrarComoAlumno(found) {
   necGuardarCache('perfil', found.id, found);
   const inactivo24h = huboInactividad24h(found);
   await registrarAcceso(found);
+  if (volverABiblioteca()) return;
   renderUI(found);
   nicaHomeScreen = 's-student';
   showScreen('s-student', { replace: true });
@@ -3392,6 +3405,7 @@ async function asegurarPanelAdminHTML() {
 async function entrarComoAdmin() {
   localStorage.setItem('nica_sesion_activa', 'true');
   localStorage.removeItem('nica_ultima_pantalla');
+  if (volverABiblioteca()) return;
   await asegurarPanelAdminHTML();
   nicaHomeScreen = 's-admin';
   showScreen('s-admin', { replace: true }); cargarDatosAdmin();
@@ -5603,7 +5617,7 @@ window.renderMenuDrawer = function () {
   if (!cont) return;
   if (!(menuCatsListo && menuBtnsListo)) { cont.innerHTML = ''; return; }   // todavía cargando: no se dibuja nada
   const { cats, btns } = menuDatos();
-  const vis = btns.filter(menuVisibleParaMi).filter(b => !(b.destino === 'videos' && menuVideosVacio()));
+  const vis = btns.filter(menuVisibleParaMi).filter(b => b.destino !== 'recursos').filter(b => !(b.destino === 'videos' && menuVideosVacio()));
   menuIdx = {}; vis.forEach(b => { menuIdx[b.id] = b; });
   const idsCat = new Set(cats.map(c => c.id));
   // botones sueltos (sin categoría) arriba, luego cada categoría con su lista
