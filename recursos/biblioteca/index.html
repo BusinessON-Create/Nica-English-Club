@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Biblioteca VIP · Nica English Club</title>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -150,6 +150,19 @@ dialog::backdrop{background:rgba(5,4,2,.72);-webkit-backdrop-filter:blur(6px);ba
 .banner .pod{position:relative;left:auto;bottom:auto;z-index:2}
 @media (min-width:600px){.banner{min-height:300px;padding:26px 32px}.banner #foto{width:68px;height:68px}.banner #frase{max-width:50%}}
 @media (min-width:1024px){.banner{padding:36px 56px}.banner #foto{width:76px;height:76px}.banner #nombre{font-size:26px}.banner #frase{max-width:44%}}
+/* ===== Comportamiento de app (igual que Podcasts) y niveles que siempre caben ===== */
+html{overscroll-behavior:none;-webkit-text-size-adjust:100%;scrollbar-width:none;color-scheme:dark}
+*{scrollbar-width:none;-webkit-tap-highlight-color:transparent}*::-webkit-scrollbar{display:none}
+body{min-height:100dvh;overflow-x:hidden;-webkit-user-select:none;user-select:none;background:radial-gradient(900px 420px at 50% -140px,rgba(240,180,41,.14),transparent 70%),var(--bg);padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+input{-webkit-user-select:text;user-select:text}
+button,a,.chip,.rec{touch-action:manipulation}
+button:active,.chip:active,.fav:active{transform:scale(.96)}
+.rec:active{transform:scale(.98)}
+@media (max-width:1023px){main{padding:16px 18px calc(40px + env(safe-area-inset-bottom,0px))}}
+.niveles{grid-template-columns:repeat(6,minmax(0,1fr))}
+.niveles button{min-width:0}
+@media (max-width:599px){.niveles .pal{display:none}.niveles small{font-size:11px}}
+.ind-caja{max-height:min(82dvh,720px)}
 </style>
 </head>
 <body>
@@ -348,7 +361,8 @@ function dibujar() {
     if (n === 'Joyas') {
       t.innerHTML = '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20M8 9l4 12 4-12-4-6z"/></svg>';
       b.setAttribute('aria-label', 'Joyas del inglés');
-    } else t.textContent = n; c.textContent = n === 'Joyas' ? 'Joyas' : total + (total === 1 ? ' recurso' : ' recursos');
+    } else t.textContent = n; c.textContent = n === 'Joyas' ? 'Joyas' : String(total);
+    if (n !== 'Joyas') { const w = document.createElement('span'); w.className = 'pal'; w.textContent = total === 1 ? ' recurso' : ' recursos'; c.append(w); }
     b.append(t, c); b.className = (n === nivel && !global ? 'on' : '') + (n === 'Joyas' ? ' joyas' : '');
     b.onclick = () => { nivel = n; busqueda = ''; soloFav = false; $('buscar').value = ''; dibujar(); };
     return b;
