@@ -60,6 +60,18 @@ h1{font-size:24px}
 @media (prefers-reduced-motion:reduce){#frase{animation:none}}
 .niveles{grid-template-columns:repeat(5,1fr);gap:6px}.niveles button{padding:12px 2px}.niveles small{display:block;font-size:11px}
 .niveles button.joyas{grid-column:1/-1}
+.niveles{grid-template-columns:repeat(6,1fr)}
+.niveles button.joyas{grid-column:auto;display:grid;place-content:center;justify-items:center;color:var(--gold);background:linear-gradient(135deg,rgba(255,255,255,.18),rgba(240,180,41,.10) 45%,rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.28);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 6px 20px rgba(240,180,41,.22);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.niveles button.joyas.on{color:#fff;border-color:var(--gold);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 0 22px rgba(240,180,41,.55)}
+.niveles button.joyas.on small{color:#fff}
+@media (max-width:599px){.niveles button.joyas small{display:none}.niveles small{font-size:9px}}
+/* Banner: fondo por tamaño de pantalla. Si la imagen no existe queda el fondo oscuro */
+.banner{color:#fff;aspect-ratio:2/1;min-height:0;background:url(img/banner-cel.webp) right center/cover,linear-gradient(120deg,#17140f,#4a3610)}
+.banner::after{display:none}
+.banner::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,8,5,.75),rgba(10,8,5,.35) 55%,transparent 80%)}
+#frase{max-width:62%;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+@media (min-width:600px){.banner{aspect-ratio:5/2;background-image:url(img/banner-tablet.webp),linear-gradient(120deg,#17140f,#4a3610)}}
+@media (min-width:1024px){main{max-width:960px}.banner{aspect-ratio:5/2;background-image:url(img/banner-pc.webp),linear-gradient(120deg,#17140f,#4a3610)}}
 </style>
 </head>
 <body>
@@ -83,7 +95,7 @@ h1{font-size:24px}
       <h1 id="nombre"></h1>
     </header>
     <div class="banner"><p id="frase"></p></div>
-    <h2>Inglés general</h2>
+    <h2>Your English World</h2>
     <div class="niveles" id="niveles"></div>
     <div id="lista"></div>
   </div>
@@ -99,7 +111,7 @@ const app = initializeApp(firebaseConfig), db = getFirestore(app);
 // Misma forma de guardar la sesión que la página principal
 const auth = initializeAuth(app, { persistence: [browserLocalPersistence, indexedDBLocalPersistence], popupRedirectResolver: browserPopupRedirectResolver });
 const ADMIN = '95gusmg@gmail.com';
-const NIVELES = ['A1','A2','B1','B2','C1','Joyas'];
+const NIVELES = ['Joyas','A1','A2','B1','B2','C1'];
 const FRASES = ['Cada día que practicás, tu inglés avanza.','Equivocarte también es aprender.','Hablá primero, perfeccioná después.','Poco a poco, pero sin parar.','Tu yo del futuro te lo va a agradecer.'];
 const $ = id => document.getElementById(id);
 let rechazado = false, recursos = [], nivel = 'A1', turno = Math.floor(Math.random() * FRASES.length);
@@ -150,7 +162,10 @@ function dibujar() {
   $('niveles').replaceChildren(...NIVELES.map(n => {
     const b = document.createElement('button'), t = document.createElement('b'), c = document.createElement('small');
     const total = recursos.filter(r => nivelDe(r) === n).length;
-    t.textContent = n === 'Joyas' ? '💎 Joyas del inglés' : n; c.textContent = total + (total === 1 ? ' recurso' : ' recursos');
+    if (n === 'Joyas') {
+      t.innerHTML = '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20M8 9l4 12 4-12-4-6z"/></svg>';
+      b.setAttribute('aria-label', 'Joyas del inglés');
+    } else t.textContent = n; c.textContent = n === 'Joyas' ? 'Joyas' : total + (total === 1 ? ' recurso' : ' recursos');
     b.append(t, c); b.className = (n === nivel ? 'on' : '') + (n === 'Joyas' ? ' joyas' : '');
     b.onclick = () => { nivel = n; dibujar(); };
     return b;
