@@ -263,12 +263,21 @@ const iconoCorazon = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none
 
 /* ---------- Portadas ---------- */
 function ponerPortada(caja, r) {
-  const src = r.portada ? enlaceSeguro(r.portada) : 'img/portadas/' + slug(r.titulo) + '.webp';
-  if (!src) return;
-  const im = new Image();
-  im.alt = ''; im.decoding = 'async';
-  im.onload = () => caja.replaceChildren(im);   // si el archivo no existe, se queda la ★ / el nivel
-  im.src = src;
+  // Orden: portada propia → archivo con el nombre del título → diamante (si es Joya) → portada genérica
+  const lista = [];
+  if (r.portada && enlaceSeguro(r.portada)) lista.push(enlaceSeguro(r.portada));
+  lista.push('img/portadas/' + slug(r.titulo) + '.webp');
+  if (nivelDe(r) === 'Joyas') lista.push('img/portadas/nivel-joyas.webp');
+  lista.push('img/portadas/recursos-nuevos.webp');
+  const probar = i => {
+    if (i >= lista.length) return;            // si no hay ninguna, se queda la ★ / el nivel
+    const im = new Image();
+    im.alt = ''; im.decoding = 'async';
+    im.onload = () => caja.replaceChildren(im);
+    im.onerror = () => probar(i + 1);
+    im.src = lista[i];
+  };
+  probar(0);
 }
 
 function tarjeta(r) {
