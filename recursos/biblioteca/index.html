@@ -72,6 +72,62 @@ h1{font-size:24px}
 #frase{max-width:62%;text-shadow:0 2px 12px rgba(0,0,0,.6)}
 @media (min-width:600px){.banner{aspect-ratio:5/2;background-image:url(img/banner-tablet.webp),linear-gradient(120deg,#17140f,#4a3610)}}
 @media (min-width:1024px){main{max-width:960px}.banner{aspect-ratio:5/2;background-image:url(img/banner-pc.webp),linear-gradient(120deg,#17140f,#4a3610)}}
+
+/* ===== Banner mejorado (PC / tablet / celular) ===== */
+#frase{max-width:54%}
+@media (min-width:600px){#frase{max-width:50%}}
+@media (min-width:1024px){
+  main{max-width:1120px;padding:24px}
+  .banner{aspect-ratio:2.5/1;padding:0 56px;border-radius:28px;box-shadow:0 20px 60px rgba(0,0,0,.45),0 0 0 1px rgba(240,180,41,.18)}
+  .banner::before{background:linear-gradient(90deg,rgba(10,8,5,.55),rgba(10,8,5,.15) 45%,transparent 65%)}
+  #frase{font-size:clamp(34px,3.4vw,46px);max-width:44%;line-height:1.12}
+  #lista{grid-template-columns:repeat(2,1fr)}
+}
+
+/* ===== Buscador, favoritos e índice ===== */
+.herramientas{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.buscar{flex:1 1 240px;position:relative;display:block}
+.buscar svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--muted);pointer-events:none}
+.buscar input{width:100%;padding-left:44px;-webkit-appearance:none;appearance:none}
+.buscar input::placeholder{color:var(--muted)}
+.chip{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.chip .n{font-size:12px;line-height:1;background:rgba(255,255,255,.12);border-radius:99px;padding:3px 8px}
+.chip[aria-pressed="true"]{background:var(--gold);color:#1b1406;border-color:var(--gold);font-weight:600}
+.chip[aria-pressed="true"] .n{background:rgba(27,20,6,.18)}
+.estado{margin-top:12px;color:var(--muted);font-size:14px}
+
+.rec{position:relative;min-height:104px}
+.rec-link{display:flex;flex:1;min-width:0;color:inherit;text-decoration:none}
+.rec-link div:last-child{min-width:0}
+.portada{width:104px;overflow:hidden}
+.portada img{width:100%;height:100%;object-fit:cover;display:block}
+.fav{align-self:center;flex:none;margin-right:12px;width:44px;height:44px;padding:0;border-radius:50%;display:grid;place-items:center;background:transparent;color:var(--muted);transition:color .15s,border-color .15s,background .15s,transform .15s}
+.fav:hover{color:var(--gold);border-color:var(--gold)}
+.fav.on{color:var(--gold);border-color:var(--gold);background:rgba(240,180,41,.12)}
+.fav.on svg{fill:currentColor}
+.fav.pop{animation:pop .35s ease}
+@keyframes pop{40%{transform:scale(1.25)}}
+.rec.flash{animation:flash 1.8s ease}
+@keyframes flash{0%,65%{border-color:var(--gold);box-shadow:0 0 0 3px rgba(240,180,41,.35)}}
+
+dialog{margin:auto;border:0;padding:0;background:transparent;color:var(--txt);max-width:none;max-height:none}
+dialog::backdrop{background:rgba(5,4,2,.72);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.ind-caja{width:min(560px,calc(100vw - 24px));max-height:min(82vh,720px);display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:24px;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px rgba(240,180,41,.12)}
+.ind-cab{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 20px 14px;border-bottom:1px solid var(--line)}
+.ind-cab h2{margin:0;font-size:26px}
+.ind-cab small{display:block;color:var(--muted)}
+.ind-cab button{width:40px;height:40px;padding:0;border-radius:50%;flex:none}
+#indiceCuerpo{overflow:auto;padding:4px 20px 20px;overscroll-behavior:contain}
+.ind-sec h3{display:flex;align-items:baseline;gap:10px;margin:20px 0 6px;color:var(--gold);font-size:21px}
+.ind-sec h3 small{font:400 13px Figtree,system-ui,sans-serif;color:var(--muted)}
+.ind-sec ol{list-style:none}
+.ind-sec li{border-bottom:1px dotted var(--line)}
+.ind-sec li:last-child{border-bottom:0}
+.ind-item{width:100%;display:flex;align-items:center;gap:14px;text-align:left;background:transparent;border:0;border-radius:12px;padding:11px 8px}
+.ind-item:hover{background:rgba(240,180,41,.10)}
+.ind-item .num{font:800 14px var(--fh);color:var(--gold);opacity:.85;width:26px;flex:none}
+.ind-item .tit{flex:1;min-width:0}
+.ind-item .heart{flex:none;color:var(--gold);display:flex}
 </style>
 </head>
 <body>
@@ -97,14 +153,39 @@ h1{font-size:24px}
     <div class="banner"><p id="frase"></p></div>
     <h2>Your English World</h2>
     <div class="niveles" id="niveles"></div>
+    <div class="herramientas">
+      <label class="buscar">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="buscar" type="search" placeholder="Buscar recurso por nombre…" autocomplete="off" aria-label="Buscar recurso por nombre">
+      </label>
+      <button id="btnFav" class="chip" type="button" aria-pressed="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.6 5 6.1 5c2.1 0 3.4 1.2 3.9 2.2h4c.5-1 1.8-2.2 3.9-2.2 3.500 0 5.200 3.600 3.700 6.900C19.500 16.400 12 21 12 21z" transform="translate(0 0)"/></svg>
+        Favoritos <span class="n" id="nFav">0</span>
+      </button>
+      <button id="btnIndice" class="chip" type="button">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3.500 6h.01M3.500 12h.01M3.500 18h.01"/></svg>
+        Índice
+      </button>
+    </div>
+    <p class="estado" id="estado" hidden></p>
     <div id="lista"></div>
   </div>
 </main>
 
+<dialog id="indice" aria-labelledby="indiceTitulo">
+  <div class="ind-caja">
+    <div class="ind-cab">
+      <div><h2 id="indiceTitulo">Índice</h2><small id="indiceSub"></small></div>
+      <button id="cerrarIndice" type="button" aria-label="Cerrar índice">✕</button>
+    </div>
+    <div id="indiceCuerpo"></div>
+  </div>
+</dialog>
+
 <script type="module">
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js';
 import { initializeAuth, browserLocalPersistence, indexedDBLocalPersistence, browserPopupRedirectResolver, onAuthStateChanged, signOut } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js';
-import { getFirestore, collection, query, where, limit, getDocs, orderBy } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js';
+import { getFirestore, collection, query, where, limit, getDocs, orderBy, doc, updateDoc } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js';
 import { firebaseConfig } from '../../firebase-config.js';
 
 const app = initializeApp(firebaseConfig), db = getFirestore(app);
@@ -149,7 +230,13 @@ function encabezado(a, user) {
   }
 }
 
+let busqueda = '', soloFav = false, favs = new Set(), claveFav = 'nica_favs', alumnoId = null;
+
 const nivelDe = r => NIVELES.includes(r.nivel) ? r.nivel : 'Joyas';
+// Quita tildes y mayúsculas para que "ingles" encuentre "Inglés"
+const norm = t => (t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+// Nombre del archivo de portada: parte del título antes de " — ", " - " o ":", sin tildes, con guiones
+const slug = t => norm((t || '').split(/\s[—–-]\s|:/)[0]).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 
 function enlaceSeguro(u) {
   try {
@@ -158,7 +245,61 @@ function enlaceSeguro(u) {
   } catch { return null; }
 }
 
+/* ---------- Favoritos ---------- */
+function cargarFavs(a) {
+  alumnoId = a.id || null;
+  claveFav = 'nica_favs_' + (alumnoId || 'coach');
+  let local = [];
+  try { local = JSON.parse(localStorage.getItem(claveFav) || '[]'); } catch {}
+  favs = new Set(Array.isArray(a.favoritos) ? a.favoritos : local);
+}
+function guardarFavs() {
+  const lista = [...favs];
+  try { localStorage.setItem(claveFav, JSON.stringify(lista)); } catch {}
+  // Se intenta guardar también en la cuenta del alumno; si las reglas no lo permiten, queda en este dispositivo
+  if (alumnoId) updateDoc(doc(db, 'alumnos', alumnoId), { favoritos: lista }).catch(() => {});
+}
+const iconoCorazon = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-7.500-4.600-9.600-9.100C.9 8.200 2.600 4.600 6.100 4.600c2.100 0 3.400 1.200 3.900 2.200.5-1 1.800-2.200 3.900-2.200 3.500 0 5.200 3.600 3.700 6.800-2.100 4.500-9.600 9.100-9.600 9.100z"/></svg>';
+
+/* ---------- Portadas ---------- */
+function ponerPortada(caja, r) {
+  const src = r.portada ? enlaceSeguro(r.portada) : 'img/portadas/' + slug(r.titulo) + '.webp';
+  if (!src) return;
+  const im = new Image();
+  im.alt = ''; im.decoding = 'async';
+  im.onload = () => caja.replaceChildren(im);   // si el archivo no existe, se queda la ★ / el nivel
+  im.src = src;
+}
+
+function tarjeta(r) {
+  const nv = nivelDe(r), esFav = favs.has(r.id);
+  const el = document.createElement('div'), a = document.createElement('a'), p = document.createElement('div');
+  const d = document.createElement('div'), h = document.createElement('h3'), f = document.createElement('button');
+  el.className = 'rec'; el.dataset.id = r.id;
+  a.className = 'rec-link'; a.href = enlaceSeguro(r.url); a.target = '_blank'; a.rel = 'noopener';
+  p.className = 'portada'; p.textContent = nv === 'Joyas' ? '★' : nv;
+  ponerPortada(p, r);
+  h.textContent = r.titulo || 'Recurso'; d.append(h); a.append(p, d);
+  f.type = 'button'; f.className = 'fav' + (esFav ? ' on' : '');
+  f.setAttribute('aria-pressed', esFav);
+  f.setAttribute('aria-label', (esFav ? 'Quitar de favoritos: ' : 'Agregar a favoritos: ') + (r.titulo || 'Recurso'));
+  f.innerHTML = iconoCorazon;
+  f.onclick = () => {
+    favs.has(r.id) ? favs.delete(r.id) : favs.add(r.id);
+    guardarFavs();
+    if (soloFav) return dibujar();            // en la vista de favoritos, desaparece al quitarlo
+    f.classList.toggle('on', favs.has(r.id));
+    f.setAttribute('aria-pressed', favs.has(r.id));
+    f.classList.remove('pop'); void f.offsetWidth; f.classList.add('pop');
+    $('nFav').textContent = recursos.filter(x => favs.has(x.id)).length;
+  };
+  el.append(a, f);
+  return el;
+}
+
+/* ---------- Pantalla principal ---------- */
 function dibujar() {
+  const q = norm(busqueda), global = !!q || soloFav;
   $('niveles').replaceChildren(...NIVELES.map(n => {
     const b = document.createElement('button'), t = document.createElement('b'), c = document.createElement('small');
     const total = recursos.filter(r => nivelDe(r) === n).length;
@@ -166,24 +307,77 @@ function dibujar() {
       t.innerHTML = '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20M8 9l4 12 4-12-4-6z"/></svg>';
       b.setAttribute('aria-label', 'Joyas del inglés');
     } else t.textContent = n; c.textContent = n === 'Joyas' ? 'Joyas' : total + (total === 1 ? ' recurso' : ' recursos');
-    b.append(t, c); b.className = (n === nivel ? 'on' : '') + (n === 'Joyas' ? ' joyas' : '');
-    b.onclick = () => { nivel = n; dibujar(); };
+    b.append(t, c); b.className = (n === nivel && !global ? 'on' : '') + (n === 'Joyas' ? ' joyas' : '');
+    b.onclick = () => { nivel = n; busqueda = ''; soloFav = false; $('buscar').value = ''; dibujar(); };
     return b;
   }));
-  const items = recursos.filter(r => nivelDe(r) === nivel && enlaceSeguro(r.url)).map(r => {
-    const a = document.createElement('a'), p = document.createElement('div'), d = document.createElement('div'), h = document.createElement('h3');
-    a.className = 'rec'; a.href = enlaceSeguro(r.url); a.target = '_blank'; a.rel = 'noopener';
-    p.className = 'portada'; p.textContent = nivel === 'Joyas' ? '★' : nivel;
-    h.textContent = r.titulo || 'Recurso'; d.append(h); a.append(p, d);
-    return a;
-  });
+
+  $('nFav').textContent = recursos.filter(r => favs.has(r.id)).length;
+  $('btnFav').setAttribute('aria-pressed', soloFav);
+
+  const lista = recursos.filter(r => enlaceSeguro(r.url)
+    && (q ? norm(r.titulo).includes(q) : (soloFav || nivelDe(r) === nivel))
+    && (!soloFav || favs.has(r.id)));
+
+  const est = $('estado');
+  if (q) est.textContent = lista.length + (lista.length === 1 ? ' resultado' : ' resultados') + ' para “' + busqueda.trim() + '”' + (soloFav ? ' en tus favoritos' : '');
+  else if (soloFav) est.textContent = 'Tus favoritos';
+  else est.textContent = '';
+  est.hidden = !est.textContent;
+
+  const items = lista.map(tarjeta);
   if (!items.length) {
     const v = document.createElement('p');
-    v.className = 'vacio'; v.textContent = 'Todavía no hay recursos aquí. Probá otro nivel.';
+    v.className = 'vacio';
+    v.textContent = q ? 'No encontré recursos con ese nombre. Probá con otra palabra.'
+      : soloFav ? 'Todavía no tenés favoritos. Tocá el corazón en cualquier recurso para guardarlo aquí.'
+      : 'Todavía no hay recursos aquí. Probá otro nivel.';
     items.push(v);
   }
   $('lista').replaceChildren(...items);
 }
+
+/* ---------- Índice ---------- */
+function irA(r) {
+  nivel = nivelDe(r); busqueda = ''; soloFav = false; $('buscar').value = '';
+  dibujar(); $('indice').close();
+  const el = document.querySelector('.rec[data-id="' + CSS.escape(r.id) + '"]');
+  if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); el.classList.add('flash'); }
+}
+function dibujarIndice() {
+  const validos = recursos.filter(r => enlaceSeguro(r.url));
+  $('indiceSub').textContent = validos.length + (validos.length === 1 ? ' recurso' : ' recursos') + ' en total';
+  const secciones = NIVELES.map(n => {
+    const items = validos.filter(r => nivelDe(r) === n);
+    if (!items.length) return null;
+    const sec = document.createElement('section'), h = document.createElement('h3'), ol = document.createElement('ol');
+    sec.className = 'ind-sec';
+    h.textContent = n === 'Joyas' ? '★ Joyas' : 'Nivel ' + n;
+    const cuenta = document.createElement('small'); cuenta.textContent = items.length + (items.length === 1 ? ' recurso' : ' recursos');
+    h.append(cuenta);
+    items.forEach((r, i) => {
+      const li = document.createElement('li'), b = document.createElement('button');
+      const num = document.createElement('span'), tit = document.createElement('span');
+      b.type = 'button'; b.className = 'ind-item';
+      num.className = 'num'; num.textContent = String(i + 1).padStart(2, '0');
+      tit.className = 'tit'; tit.textContent = r.titulo || 'Recurso';
+      b.append(num, tit);
+      if (favs.has(r.id)) { const c = document.createElement('span'); c.className = 'heart'; c.innerHTML = iconoCorazon.replace(/width="22" height="22"/, 'width="16" height="16" fill="currentColor"'); b.append(c); }
+      b.onclick = () => irA(r);
+      li.append(b); ol.append(li);
+    });
+    sec.append(h, ol);
+    return sec;
+  }).filter(Boolean);
+  $('indiceCuerpo').replaceChildren(...secciones);
+}
+
+$('buscar').addEventListener('input', e => { busqueda = e.target.value; dibujar(); });
+$('btnFav').addEventListener('click', () => { soloFav = !soloFav; dibujar(); });
+$('btnIndice').addEventListener('click', () => { dibujarIndice(); $('indice').showModal(); document.body.style.overflow = 'hidden'; });
+$('cerrarIndice').addEventListener('click', () => $('indice').close());
+$('indice').addEventListener('click', e => { if (e.target === $('indice')) $('indice').close(); });
+$('indice').addEventListener('close', () => { document.body.style.overflow = ''; });
 
 onAuthStateChanged(auth, async user => {
   if (!user || user.isAnonymous) {
@@ -200,13 +394,15 @@ onAuthStateChanged(auth, async user => {
       return;
     }
     const s = await getDocs(query(collection(db, 'enlaces'), orderBy('fecha','desc')));
-    recursos = s.docs.map(d => d.data());
+    recursos = s.docs.map(d => ({ ...d.data(), id: d.id }));
     // Deja la sesión marcada igual que la página principal, para que al volver no pida entrar otra vez
     try {
       localStorage.setItem('nica_sesion_activa', 'true');
       if (alumno.id) localStorage.setItem('nica_alumno_id', alumno.id);
     } catch {}
-    encabezado(alumno, user); dibujar();
+    cargarFavs(alumno); encabezado(alumno, user); dibujar();
+    // Ayuda para el coach: en la consola (F12) aparece el nombre exacto de archivo de cada portada
+    if (user.email && user.email.toLowerCase() === ADMIN) console.table(recursos.map(r => ({ titulo: r.titulo, archivo: 'img/portadas/' + slug(r.titulo) + '.webp' })));
     // La pantalla de entrada se ve completa, sin parpadear
     await new Promise(ok => setTimeout(ok, Math.max(0, 1500 - (Date.now() - inicio))));
     ver('contenido');
