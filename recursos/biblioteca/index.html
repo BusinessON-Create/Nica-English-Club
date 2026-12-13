@@ -140,6 +140,16 @@ dialog::backdrop{background:rgba(5,4,2,.72);-webkit-backdrop-filter:blur(6px);ba
 @media (min-width:600px){.pod{left:32px;bottom:20px}}
 @media (min-width:1024px){.pod{left:56px;bottom:36px;padding:13px 18px 13px 20px;font-size:17px;border-radius:16px}}
 @media (prefers-reduced-motion:reduce){.pod .dot{animation:none}}
+/* ===== Banner con foto y nombre dentro; tipografía igual a la portada de Podcasts ===== */
+.banner{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:14px;min-height:340px;padding:22px 20px}
+.perfil{position:relative;z-index:1;display:flex;align-items:center;gap:12px;max-width:100%}
+.banner #foto{width:60px;height:60px;border:2px solid var(--gold);box-shadow:0 0 0 3px rgba(240,180,41,.18),0 6px 18px rgba(0,0,0,.45);font:800 24px 'Bricolage Grotesque',system-ui,sans-serif;color:var(--gold);flex:none}
+.banner #nombre{font:800 clamp(18px,5vw,22px)/1.1 'Bricolage Grotesque',system-ui,sans-serif;letter-spacing:-.02em;color:#f4efe6;text-shadow:0 2px 12px rgba(0,0,0,.6);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.banner #frase{margin:auto 0;max-width:62%;color:#f4efe6;font-weight:800;letter-spacing:-.035em;line-height:1.04}
+.banner #frase .oro{display:block;color:var(--gold)}
+.banner .pod{position:relative;left:auto;bottom:auto;z-index:2}
+@media (min-width:600px){.banner{min-height:300px;padding:26px 32px}.banner #foto{width:68px;height:68px}.banner #frase{max-width:50%}}
+@media (min-width:1024px){.banner{padding:36px 56px}.banner #foto{width:76px;height:76px}.banner #nombre{font-size:26px}.banner #frase{max-width:44%}}
 </style>
 </head>
 <body>
@@ -158,11 +168,11 @@ dialog::backdrop{background:rgba(5,4,2,.72);-webkit-backdrop-filter:blur(6px);ba
 
   <div id="contenido" hidden>
     <a class="volver home" href="../../index.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Home</a>
-    <header>
-      <div id="foto"></div>
-      <h1 id="nombre"></h1>
-    </header>
     <div class="banner">
+      <div class="perfil">
+        <div id="foto"></div>
+        <h1 id="nombre"></h1>
+      </div>
       <p id="frase"></p>
       <a class="pod" href="https://app.nicaenglishclub.com/recursos/necpodcasts/" aria-label="Ir a Podcasts">
         <span class="dot" aria-hidden="true"></span>Podcasts
@@ -218,7 +228,12 @@ let rechazado = false, recursos = [], nivel = 'A1', turno = Math.floor(Math.rand
 const ver = id => ['cargando','acceso','contenido'].forEach(x => $(x).hidden = x !== id);
 const frase = () => {
   const p = $('frase');
-  p.textContent = FRASES[turno++ % FRASES.length];
+  const t = FRASES[turno++ % FRASES.length], pal = t.split(' ');
+  let corte = t.search(/[,.] /) + 1;
+  if (corte <= 0) corte = pal.slice(0, Math.floor(pal.length / 2)).join(' ').length;
+  const a = document.createTextNode(t.slice(0, corte).trim()), b = document.createElement('span');
+  b.className = 'oro'; b.textContent = t.slice(corte).trim();
+  p.replaceChildren(a, b);
   p.style.animation = 'none'; void p.offsetWidth; p.style.animation = '';
 };
 const inicio = Date.now();
