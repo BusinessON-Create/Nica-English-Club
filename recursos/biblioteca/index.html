@@ -166,6 +166,10 @@ button:active,.chip:active,.fav:active{transform:scale(.96)}
 /* ===== Arreglo: el banner era más ancho que la pantalla (min-height + aspect-ratio lo ensanchaba) ===== */
 .banner{aspect-ratio:auto;max-width:100%;min-width:0}
 @media (min-width:1024px){.banner{aspect-ratio:2.5/1;min-height:0}}
+/* ===== Miniatura de portada en el índice ===== */
+.ind-item .mini{flex:none;width:52px;height:52px;border-radius:12px;overflow:hidden;display:grid;place-items:center;font:800 15px var(--fh);color:var(--gold);background:radial-gradient(circle at 30% 20%,#5a4314,#1d170b 75%);border:1px solid var(--line)}
+.ind-item .mini img{width:100%;height:100%;object-fit:cover;display:block}
+.ind-item .num{width:22px}
 </style>
 </head>
 <body>
@@ -239,7 +243,7 @@ const ADMIN = '95gusmg@gmail.com';
 const NIVELES = ['Joyas','A1','A2','B1','B2','C1'];
 const FRASES = ['Cada día que practicás, tu inglés avanza.','Equivocarte también es aprender.','Hablá primero, perfeccioná después.','Poco a poco, pero sin parar.','Tu yo del futuro te lo va a agradecer.'];
 const $ = id => document.getElementById(id);
-let rechazado = false, recursos = [], nivel = 'A1', turno = Math.floor(Math.random() * FRASES.length);
+let rechazado = false, recursos = [], nivel = 'Joyas', turno = Math.floor(Math.random() * FRASES.length);
 
 const ver = id => ['cargando','acceso','contenido'].forEach(x => $(x).hidden = x !== id);
 const frase = () => {
@@ -420,7 +424,10 @@ function dibujarIndice() {
       b.type = 'button'; b.className = 'ind-item';
       num.className = 'num'; num.textContent = String(i + 1).padStart(2, '0');
       tit.className = 'tit'; tit.textContent = r.titulo || 'Recurso';
-      b.append(num, tit);
+      const mini = document.createElement('span');
+      mini.className = 'mini'; mini.textContent = n === 'Joyas' ? '★' : n;
+      ponerPortada(mini, r);
+      b.append(num, mini, tit);
       if (favs.has(r.id)) { const c = document.createElement('span'); c.className = 'heart'; c.innerHTML = iconoCorazon.replace(/width="22" height="22"/, 'width="16" height="16" fill="currentColor"'); b.append(c); }
       b.onclick = () => irA(r);
       li.append(b); ol.append(li);
