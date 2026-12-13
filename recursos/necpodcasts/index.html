@@ -238,10 +238,46 @@ header small{display:flex;align-items:center;gap:7px}
   .n-fb{padding:16px 16px 18px}
   .n-ban em{display:none}
 }
+/* ===== Pantalla de carga "Entrena tu Inglés" (igual que la Biblioteca) ===== */
+.loading-screen{position:fixed;inset:0;background:var(--bg);z-index:300;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px}
+.load-logo{width:110px;height:110px;display:flex;align-items:center;justify-content:center;overflow:visible;opacity:0;animation:splashLogo .7s ease .05s forwards}
+.load-logo img{width:100%;height:100%;object-fit:contain}
+.splash-texto{display:flex;flex-wrap:wrap;justify-content:center;font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:800;font-size:clamp(30px,8.5vw,46px);letter-spacing:-.02em;line-height:1.1;color:var(--tx);padding:0 20px;text-align:center}
+.splash-texto .sp{display:inline-block;width:.28em}
+.splash-texto .l{display:inline-block;opacity:0;animation:splashLetra .55s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(.3s + var(--i) * 45ms)}
+.splash-texto .oro{color:var(--gold);text-shadow:0 0 24px rgba(255,196,0,.35)}
+.splash-barra{width:min(180px,50vw);height:2px;border-radius:2px;background:var(--line2);overflow:hidden;opacity:0;animation:splashLogo .4s ease 1.1s forwards}
+.splash-barra::after{content:"";display:block;height:100%;width:40%;background:linear-gradient(90deg,transparent,var(--gold),transparent);animation:splashBarra 1.1s ease-in-out infinite}
+@keyframes splashLogo{from{opacity:0;transform:scale(.88) translateY(6px)}to{opacity:1;transform:none}}
+@keyframes splashLetra{from{opacity:0;transform:translateY(16px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+@keyframes splashBarra{from{transform:translateX(-100%)}to{transform:translateX(250%)}}
+@media(prefers-reduced-motion:reduce){.load-logo,.splash-texto .l,.splash-barra{opacity:1;filter:none;transform:none}}
+
+/* ===== Botón "← Home" ===== */
+.n-home{display:inline-flex;align-items:center;gap:6px;margin-top:14px;padding:8px 0;color:var(--tx);font:600 16px Figtree,system-ui,sans-serif;text-decoration:none}
+.n-home:hover{color:var(--gold)}
+.n-home:focus-visible,.n-lib:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:8px}
+
+/* ===== Botón "Biblioteca" sobre la portada (igual que Podcasts en la Biblioteca) ===== */
+.n-hero{padding-bottom:76px}
+.n-lib{position:absolute;left:24px;bottom:18px;z-index:2;display:inline-flex;align-items:center;gap:10px;padding:10px 14px 10px 16px;border-radius:14px;color:#fff;font:600 15px/1 Figtree,system-ui,sans-serif;text-decoration:none;background:rgba(14,11,7,.55);border:1px solid rgba(240,180,41,.45);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 6px 20px rgba(0,0,0,.4);transition:border-color .2s,background .2s,transform .2s}
+.n-lib:hover{border-color:var(--gold);background:rgba(240,180,41,.16);transform:translateY(-1px)}
+.n-lib svg{opacity:.75}
+.n-lib .n-libdot{width:9px;height:9px;border-radius:50%;background:#22c55e;animation:nlatido 1.8s ease-out infinite}
+@keyframes nlatido{0%{box-shadow:0 0 0 0 rgba(34,197,94,.65)}70%,100%{box-shadow:0 0 0 8px rgba(34,197,94,0)}}
+@media(max-width:560px){.n-hero{padding-bottom:76px}.n-lib{left:20px}}
 </style>
+
 </head>
 <body>
+<div class="loading-screen" id="cargando">
+<div class="load-logo"><img src="logo.png" alt=""></div>
+<div class="splash-texto" role="img" aria-label="Entrena tu Inglés"><span class="l" style="--i:0">E</span><span class="l" style="--i:1">n</span><span class="l" style="--i:2">t</span><span class="l" style="--i:3">r</span><span class="l" style="--i:4">e</span><span class="l" style="--i:5">n</span><span class="l" style="--i:6">a</span><span class="sp"></span><span class="l" style="--i:7">t</span><span class="l" style="--i:8">u</span><span class="sp"></span><span class="l oro" style="--i:9">I</span><span class="l oro" style="--i:10">n</span><span class="l oro" style="--i:11">g</span><span class="l oro" style="--i:12">l</span><span class="l oro" style="--i:13">é</span><span class="l oro" style="--i:14">s</span></div>
+<div class="splash-barra"></div>
+</div>
+<script>setTimeout(function(){var c=document.getElementById("cargando");if(c)c.remove()},1500)</script>
 <div class="wrap">
+<a class="n-home" href="https://app.nicaenglishclub.com/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Home</a>
 <header><img src="logo.png" alt="Nica English Club"><div><b>NEC PODCASTS</b><small><i class="n-dot"></i><span>Nica English Club · Training Room</span></small></div><a id="back" href="#/" hidden>← Podcasts</a><div id="me" hidden></div></header>
 <main id="app"></main>
 <footer>No estudies inglés. Entrénalo.</footer>
@@ -388,7 +424,7 @@ function home(){
   const lv=LS.get('lvl','A1'),list=eps.filter(e=>e.level===lv),f=list[0],rest=list.slice(1),vis=showAll?rest:rest.slice(0,4);
   const cnt=l=>eps.filter(e=>e.level===l).length;
   const best=f?LS.get('best:'+f.id,null):null;
-  app.innerHTML=`<section class="n-hero"><h1>Train your ears.<span>Understand more.</span></h1><p>Listen to real situations, improve your comprehension and build confidence in English.</p></section>
+  app.innerHTML=`<section class="n-hero"><h1>Train your ears.<span>Understand more.</span></h1><p>Listen to real situations, improve your comprehension and build confidence in English.</p><a class="n-lib" href="https://app.nicaenglishclub.com/recursos/biblioteca/index.html" aria-label="Ir a Biblioteca"><span class="n-libdot" aria-hidden="true"></span>Biblioteca<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></section>
   <section class="n-panel"><div class="n-ph"><svg viewBox="0 0 24 24"><path d="M4 14h4v6H4zM10 8h4v12h-4zM16 3h4v17h-4z"/></svg>Choose your level<small>${LEVELS.length} LEVELS</small></div>
   <div class="n-lvs">${LEVELS.map(l=>{const n=cnt(l);return `<button class="n-lv${l===lv?' on':''}" data-l="${l}"><b>${l}</b><small>${n||'—'}<span class="n-e"> ${n===1?'episode':'episodes'}</span><span class="n-s"> ep.</span></small></button>`}).join('')}</div>
   <a class="n-book" href="#/cuaderno">${BOOK}Mi cuaderno <em>${eps.reduce((s,e)=>s+liveV(e.id).length,0)}</em></a></section>
