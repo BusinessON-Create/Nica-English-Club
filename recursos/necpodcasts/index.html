@@ -386,7 +386,10 @@ async function cloudInit(){
   try{
     const B=`https://www.gstatic.com/firebasejs/${FBV}/`;
     const[A,Au,fs]=await Promise.all([import(B+'firebase-app.js'),import(B+'firebase-auth.js'),import(B+'firebase-firestore.js')]);
-    const app=A.getApps().length?A.getApp():A.initializeApp(FBC),auth=Au.getAuth(app),db=fs.getFirestore(app);
+    const app=A.getApps().length?A.getApp():A.initializeApp(FBC),db=fs.getFirestore(app);
+    // Guarda la sesión igual que la Biblioteca
+    let auth;
+    try{auth=Au.initializeAuth(app,{persistence:[Au.browserLocalPersistence,Au.indexedDBLocalPersistence],popupRedirectResolver:Au.browserPopupRedirectResolver})}catch(e){auth=Au.getAuth(app)}
     Au.onAuthStateChanged(auth,async u=>{
       CL.ref=null;
       if(!u||u.isAnonymous||!u.email){CL.st='off';showMe();setLabel();return}
