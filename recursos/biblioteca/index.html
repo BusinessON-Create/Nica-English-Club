@@ -248,7 +248,7 @@ main{--mp:18px}
 <script type="module">
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js';
 import { initializeAuth, browserLocalPersistence, indexedDBLocalPersistence, browserPopupRedirectResolver, onAuthStateChanged, signOut } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js';
-import { getFirestore, collection, query, where, limit, getDocs, orderBy, doc, updateDoc } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js';
+import { getFirestore, collection, query, where, limit, getDocs, getDocsFromServer, orderBy, doc, updateDoc } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js';
 import { firebaseConfig } from '../../firebase-config.js';
 
 const app = initializeApp(firebaseConfig), db = getFirestore(app);
@@ -276,8 +276,10 @@ frase(); setInterval(frase, 9000);
 
 async function buscarAlumno(user) {
   const col = collection(db, 'alumnos'), mail = (user.email || '').toLowerCase();
-  let s = await getDocs(query(col, where('uid','==',user.uid), limit(1)));
-  if (s.empty && mail) s = await getDocs(query(col, where('email','==',mail), limit(1)));
+  // Pregunta al servidor: sin internet da error, en vez de decir que el alumno no existe
+  let s = await getDocsFromServer(query(col, where('uid','==',user.uid), limit(1)));
+  if (s.empty && mail) s = await getDocsFromServer(query(col, where('email','==',mail), limit(1)));
+  if (s.empty && user.email && user.email !== mail) s = await getDocsFromServer(query(col, where('email','==',user.email), limit(1)));
   if (!s.empty) return { ...s.docs[0].data(), id: s.docs[0].id };
   return mail === ADMIN ? { nombre: user.displayName || 'Coach' } : null;
 }
