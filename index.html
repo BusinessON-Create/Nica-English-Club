@@ -3011,10 +3011,13 @@ async function restaurarSesion(user) {
   // (1.2 s, lo que dura la animación); si es la primera vez, esperamos la respuesta real de Firebase como antes.
   const esperaMinima = new Promise(res => setTimeout(res, perfilCacheado ? 1200 : 1500));
   let destino = null;
+  let falloConexion = false;
+  const cuentaReal = !!user && !user.isAnonymous;
 
-  if (sesionGuardada && user) {
+  if (cuentaReal || (sesionGuardada && user)) {
     if (user.email && user.email.toLowerCase() === CORREO_ADMIN) {
       destino = { screen: 's-admin' };
+      localStorage.setItem('nica_sesion_activa', 'true');
     } else if (alumnoIdGuardado) {
       if (perfilCacheado) {
         // Pintamos de una con el perfil guardado; el doc real se pide en paralelo y
@@ -3041,12 +3044,41 @@ async function restaurarSesion(user) {
               destino = { screen: 's-student', alumno: fresco };
             }
           }
-        } catch (e) { console.error('No se pudo restaurar la sesión del alumno:', e); }
+        } catch (e) { falloConexion = true; console.error('No se pudo restaurar la sesión del alumno:', e); }
       }
+    } else if (cuentaReal) {
+      // Firebase tiene la sesión pero faltan los datos locales: se busca al alumno por su cuenta.
+      try {
+        const buscar = (campo, valor) => getDocs(query(collection(db,'alumnos'), where(campo,'==', valor), limit(1)));
+        let snap = await buscar('uid', user.uid);
+        if (snap.empty && user.email) snap = await buscar('email', user.email.trim().toLowerCase());
+        if (!snap.empty) {
+          const fresco = { id: snap.docs[0].id, ...snap.docs[0].data() };
+          if (fresco.suspendido) {
+            sessionStorage.setItem('nica_aviso_suspension', '1');
+            try { await signOut(auth); } catch (e) {}
+          } else {
+            localStorage.setItem('nica_sesion_activa', 'true');
+            localStorage.setItem('nica_alumno_id', fresco.id);
+            necGuardarCache('perfil', fresco.id, fresco);
+            destino = { screen: 's-student', alumno: fresco };
+          }
+        } else if (snap.metadata.fromCache) falloConexion = true;
+      } catch (e) { falloConexion = true; console.error('No se pudo recuperar la sesión del alumno:', e); }
     }
   }
 
   await esperaMinima;
+  // Sin conexión no se borra nada: se queda en el splash con opción de reintentar.
+  if (falloConexion && !destino) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = 'Sin conexión. Reintentar';
+    b.style.cssText = 'margin-top:20px;padding:12px 22px;border:0;border-radius:10px;background:var(--gold);color:#000;font-weight:700;cursor:pointer';
+    b.onclick = () => location.reload();
+    document.getElementById('loading').appendChild(b);
+    return;
+  }
   document.getElementById('loading').style.display = 'none';
   if (sessionStorage.getItem('nica_aviso_suspension')) {
     sessionStorage.removeItem('nica_aviso_suspension');
@@ -10301,17 +10333,12 @@ Keep responses SHORT: max 2 short paragraphs, roughly 60-90 words total. If you'
   var probar = location.search.indexOf('probar=') > -1;
   if (location.search.indexOf('probar=feliz') > -1) META = 0;
   var abierto = false, obs;
+  // Sale cada vez que termina el splash, haya sesión o no. No toca la sesión.
   function revisar(){
-    var st = document.getElementById('s-student');
-    if (abierto || !st || !st.classList.contains('active')) return;
-    if (Date.now() >= FIN) return obs.disconnect();
-    var hoy = new Date(Date.now() - 216e5).toISOString().slice(0,10), clave = 'an27_visto';
-    try {
-      clave += '_' + (localStorage.getItem('nica_alumno_id') || '');
-      if (!probar && localStorage.getItem(clave) === hoy) return;
-      localStorage.setItem(clave, hoy);
-    } catch(e){}
+    var splash = document.getElementById('loading');
+    if (abierto || !splash || splash.style.display !== 'none') return;
     obs.disconnect();
+    if (Date.now() >= FIN || document.body.classList.contains('neclub-visitante')) return;
     mostrar();
   }
   function mostrar(){
@@ -10386,7 +10413,7 @@ Keep responses SHORT: max 2 short paragraphs, roughly 60-90 words total. If you'
     boton.focus();
   }
   obs = new MutationObserver(revisar);
-  obs.observe(document.body, {subtree:true, attributes:true, attributeFilter:['class']});
+  obs.observe(document.getElementById('loading'), {attributes:true, attributeFilter:['style']});
   revisar();
 })();
 </script>
